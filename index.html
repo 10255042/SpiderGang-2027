@@ -57,6 +57,8 @@ p{margin:0}button{font:inherit;color:inherit;cursor:pointer;background:none;bord
 .nts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.nts b{color:var(--k);font:italic 700 22px/1.2 "Barlow Condensed",sans-serif}
 @media(max-width:1100px){#pg .dist,#pg .dist.mu{grid-template-columns:repeat(3,1fr)}#pg .dist h2{grid-column:1/-1;margin-top:10px}.alb{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:820px){#pg .dist,#pg .dist.mu{grid-template-columns:1fr 1fr}#pg .dist .c{height:70px;padding:0 12px}#pg .dist .c b{font-size:18px}.lvb{grid-template-columns:1fr 1fr;gap:8px}.lvb button{height:46px;padding:0 12px}.lvb small{display:none}.plh{flex-wrap:wrap;gap:10px 16px}.plh .vs{margin-left:0}.alb{grid-template-columns:1fr 1fr;gap:8px}.alb a{grid-template-columns:44px 1fr;column-gap:10px;height:92px;padding:0 10px}.alb i{width:44px;height:44px}.alb b{font-size:17px}.alb small{font-size:13px}.alb em{display:none}.nts{grid-template-columns:1fr}.alh{grid-template-columns:84px 1fr;gap:16px}.alh>i{width:84px;height:84px}.alh nav{grid-column:1/-1}.alh input{font-size:28px;height:44px}.alh input.s{font-size:19px;height:34px}.vs button{padding:0 9px}.fb .fg .go,.tb .go{padding:0 15px!important;font-size:18px}.tb{font-size:14px;white-space:nowrap}.bld button,.tls button{height:38px;padding:0 10px;font-size:15px}.pat{font-size:19px!important}.bar2 .dots i{width:14px}#nav{gap:6px}#nav a{font-size:19px}}
+.sg{padding-bottom:14px!important}.sg em{color:var(--ice);font-weight:600;font-size:19px}.sg summary>span{overflow:hidden;text-overflow:ellipsis}.sp{grid-column:1/-1;display:block;width:100%;height:80px;border:0;border-radius:12px;color-scheme:normal}.sp.no{display:flex;align-items:center;gap:16px;background:#10162c;border-radius:0;padding:0 14px}.sp.no i{width:60px;height:60px}.sp.no :is(a,span){color:#9fc4ff;font-weight:600}.sp.no span{color:var(--dim)}
+@media(max-width:820px){.sg summary{font-size:17px!important}.sg em{font-size:14px}}
 </style>
 </head>
 <body>
@@ -1175,21 +1177,42 @@ You can find them on every corner.|到處都有
 People take off their shoes inside.|進屋脫鞋
 The closest word is…|最接近的字是`,'Name one thing visitors get wrong.']],
 music:[
+['Lonely',`focus|成名後的孤單
+listen for|one voice, one piano
+write|two lines to your younger self`,'Can you be famous and lonely?','Justin Bieber','4y4spB9m0Q6026KfkAvy9Q'],
+['Perfect',`focus|用小事說愛
+listen for|how the story moves in time
+write|one small, perfect moment`,'What makes a moment perfect?','Ed Sheeran','0tgVpDi06FyKpA1z0VMD4v'],
+['That Should Be Me',`focus|should 的遺憾語氣
+listen for|the title coming back
+write|two lines with “should be”`,'Is it jealousy or regret?','Justin Bieber','0aPZbnkMoWJaJ5CNVLCj8S'],
+['Sunflower',`focus|花的比喻
+listen for|two singers, two styles
+write|compare a person to a plant`,'Is a sunflower strong or fragile?','Post Malone, Swae Lee','3KkXRkHbMCARz0aVfEt68P'],
+['Mistletoe',`focus|槲寄生下親吻的習俗
+listen for|a summer beat in winter
+write|a winter scene with one sound`,'What do you wait for in December?','Justin Bieber','7xapw9Oy21WpfEcib2ErSA'],
+['Santa Tell Me',`focus|向聖誕老人提問
+listen for|questions, not answers
+write|one honest question to Santa`,'Why is she afraid to fall in love?','Ariana Grande','0lizgQ7Qw35od7CYaoMBZb'],
+['All I Want for Christmas Is You',`focus|All I want is… 句型
+listen for|slow start, then the bells
+write|“All I want for 2027 is…”`,'Why does it come back every year?','Mariah Carey','0bYg9bo50gSsH3LtXe2SQn'],
 ['Heartbreak Anniversary',`focus|時間與回憶的意象
 listen for|how he stretches words
-write|two lines about a date`,'Why “anniversary” and not “memory”?'],
+write|two lines about a date`,'Why “anniversary” and not “memory”?','GIVĒON','3FAJ6O0NOHQV8Mc5Ri6ENp'],
 ['Snooze',`focus|誇張的承諾
 listen for|soft voice, strong words
-write|a promise that is too big`,'How far would you go for someone?'],
+write|a promise that is too big`,'How far would you go for someone?','SZA','4iZ4pt7kvcaH6Yo8UoZ4s2'],
 ['Off My Face',`focus|雙關與俚語
 listen for|falsetto on key words
-write|a line with two meanings`,'What does the title mean here?'],
+write|a line with two meanings`,'What does the title mean here?','Justin Bieber','3T03rPwlL8NVk1yIaxeD8U'],
 ['Peaches',`focus|用地點寫感情
 listen for|three voices, three moods
-write|a verse with three places`,'Which places would be in your song?'],
+write|a verse with three places`,'Which places would be in your song?','Justin Bieber','4iJyoBOLtHqaGxP12qzhQI'],
 ['L.A. Leakers freestyle',`focus|英國口音與押韻
 listen for|rhymes inside the line
-write|four bars with inner rhyme`,'What sounds British in his flow?'],
+write|four bars with inner rhyme`,'What sounds British in his flow?','Central Cee',''],
 ['Write a full song',`verse|tell the story
 chorus|say the feeling
 bridge|change the view`,'What is your song really about?']]};
@@ -1420,6 +1443,8 @@ const trio=()=>{const w=wk(),q=daily(),done=S.dy.d===q.d,F=flat(),v=F[q.d%F.leng
  <section class="card"><h2>Word of the day</h2><h3>${q.w[1]}</h3><div class="dq">${q.o.map((x,j)=>`<button data-q="${j}" class="${done?j===q.a?'ok':j===S.dy.j?'no':'':''}" ${done?'disabled':''}>${x}</button>`).join('')}</div><p class="${done&&S.dy.j===q.a?'g3':''}">${done?S.dy.j===q.a?'Correct. +3 XP':'Come back tomorrow':'One try a day. +3 XP'}</p></section>
  <section class="card"><h2>Clip of the day</h2><h3>${v[2]}</h3><div class="cl"><span>${v[3]}, ${v[4]}</span><b>${v[5]}</b></div><button class="go" data-clip="${v[0]}">Watch</button></section></div>
  <h2 class="hh">Next on your calendar</h2><div class="cal">${row('ielts',IP.map((p,i)=>[p[0],p[1],[...p[2],...p[3]].map(t=>['ielts-'+i+'-'+sl(t),t])]))}${row('abroad',AP.filter(p=>p[2]).map(p=>[p[0],p[1],p[2].map(t=>['abroad-'+sl(t),t])]))}${row('football',FT.map(p=>[p[0],p[1],p[2].map(t=>['football-'+sl(t),t])]))}${row('music',AM.map((m,i)=>[m[0]+' 2027',m[4],AT.map((t,j)=>[`album-${i}-${j}`,t])]))}</div>`};
+// covers come from Spotify's own player; the copy inside Claude cannot load it, so it links out instead
+const cover=(h,id)=>id&&/\.github\.io$/.test(location.hostname)?`<iframe class="sp" src="https://open.spotify.com/embed/track/${id}?theme=0" title="${h} on Spotify" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>`:`<div class="sp no"><i>${disc(1)}</i>${id?`<a href="https://open.spotify.com/track/${id}" target="_blank" rel="noopener">Play on Spotify</a>`:h.startsWith('L.A.')?'<a href="https://www.youtube.com/watch?v=RCbBHMp_z64" target="_blank" rel="noopener">Watch on YouTube</a>':'<span>Your own song</span>'}</div>`;
 const pages={home:()=>{const x=XP(),lv=Math.floor(x/12)+1,rk=RANK.filter(q=>q[0]<=lv).pop(),nr=RANK.find(q=>q[0]>lv),l=upNext(),n=o=>Object.keys(o).length,m=l.m.find(k=>!S.best[k])||l.m[0],all=n(S.read)>=LS.length;
  return goal()+`<div class="me"><section class="card pf"><div class="av"><div class="im">${S.pic?'<img id="pic" alt="Your photo">':face(S.ava,'m')}</div><b>LV ${lv}</b></div><input type="text" id="nm" maxlength="16" placeholder="Your name" aria-label="Your name" autocomplete="off"><div class="rk">${rk[1]}${S.pic?'':', '+MASK[S.ava][5]}</div><div class="xb"><i style="width:${x%12/12*100}%"></i></div><p>${12-x%12} XP to level ${lv+1}</p><div class="pick" role="group" aria-label="Choose a mask">${AV.map((a,i)=>`<button data-a="${i}" aria-label="${MASK[i][5]} mask" title="${MASK[i][5]}" aria-pressed="${!S.pic&&i===S.ava}">${face(i,i)}</button>`).join('')}</div><label class="up"><input type="file" id="ph" accept="image/*">Use my own photo</label><div class="pf2"><button class="up" data-go="save">${who==='kyle'?'Teacher desk':'My record'}</button><button class="up" id="lo">Log out</button></div></section>
  <section class="card nxt"><div><span>${all?'All reviewed. Go again':'Start here'}: ${l.w}</span><h2>${l.t}</h2><p>${l.l}</p></div><div class="steps"><button class="hot" data-go="week-${l.id}"><i>1</i><b>Review the lesson</b><small>${S.read[l.id]?'Done':'+5 XP'}</small></button><button data-run="${l.d}"><i>2</i><b>Word run</b><small class="${S.run[l.d]?'ok':''}">${S.run[l.d]?`Best ${S.run[l.d]} / 10`:'10 questions'}</small></button><button data-m="${m}"><i>3</i><b>Talk to ${M[m].who}</b><small class="${S.best[m]?'ok':''}">${S.best[m]?`Best ${S.best[m]} / 12`:'4 replies'}</small></button></div></section></div>${trio()}
@@ -1428,7 +1453,7 @@ save:()=>{const t=who==='kyle',D0=t?fresh('skylar',store('wq-skylar-view')||stor
  h=`<h1>${t?'Skylar’s record':'My record'}</h1><div class="kp">${[['Level',Math.floor(XP()/12)+1],['Lessons',n(S.read)+' / '+LS.length],['Word runs',n(S.run)+' / '+ORD.length],['Missions',n(S.best)+' / '+Object.keys(M).length]].map(q=>`<div><b>${q[1]}</b><span>${q[0]}</span></div>`).join('')}</div><h2 class="hh">Courses</h2>${t?courseCards().replace(/<a href="[^"]*"/g,'<div class="cx"').replace(/<\/a>/g,'</div>'):courseCards()}<h2 class="hh">Activity</h2><div class="lg">${S.log.length?S.log.slice(-40).reverse().map(x=>`<div><span>${d(+x[0])}</span><i>${esc(x[1])}</i><b>${esc(x[2])}</b><em>${esc(x[3])}</em></div>`).join(''):'<div><b>Nothing yet</b></div>'}</div>`}finally{S=o}
  return h+`<h2 class="hh">${t?'Load her save code':'Move to another device'}</h2><div class="box2"><p>${t?'Ask Skylar for the code from My record, then paste it here.':'Copy this code. Paste it on the other device, or send it to Kyle.'}</p>${t?'':'<button class="go" id="cc" style="margin:14px 0">Copy save code</button>'}<textarea id="sc" style="min-height:96px" placeholder="Paste a save code" aria-label="Save code"></textarea><button class="go b" id="lc">Load code</button><p id="sm" role="status" style="margin-top:10px"></p></div>`},
 course:()=>course(location.hash.slice(8)),
-music:()=>{const[d,n]=prog('music'),mo=D.find(x=>x.n==='Music').m;return`<h1 class="sm">${ic('music')}Music</h1><div class="cb"><div id="pbw">${pbar(d,n)}</div><span id="pbn">${d} / ${n}</span></div><h2 class="hh">2027: twelve albums</h2><div class="alb">${AM.map((m,i)=>{const[t,a]=alb(i),k=AT.filter((_,j)=>S.tk[`album-${i}-${j}`]).length;return`<a href="#album-${i}" style="--k:${VC[i]}"><i>${disc(i)}</i><span>${m[0]}</span><b>${esc(t)||'To come'}</b><small>${esc(a)||m[4]}</small><em>${k} / 4</em></a>`}).join('')}</div><h2 class="hh">Talk about music</h2><div class="dist mu">${mo.map(m=>`<button class="c" data-m="${m}"><b>${M[m].n}</b>${dots('m-'+m)}</button>`).join('')}</div><div class="act" style="margin-top:14px"><button class="go b" data-run="music">Word run</button><button class="go b" data-clip="music">Music clips</button><button class="go b" data-go="week-w2">Four Songs</button></div><h2 class="hh">Songs to study</h2><div class="two">${TP.music.map(([h,rows,q])=>{const k='music-'+sl(h);return`<div class="tp"><input type="checkbox" data-tk="${k}" aria-label="Done: ${h}" ${S.tk[k]?'checked':''}><details><summary>${h}</summary>${rows.split('\n').map(x=>{const[p,z]=x.split('|');return`<div class="rw"><b>${p}</b><span>${z}</span></div>`}).join('')}<div class="rw q">${q}</div></details></div>`}).join('')}</div>`},
+music:()=>{const[d,n]=prog('music'),mo=D.find(x=>x.n==='Music').m;return`<h1 class="sm">${ic('music')}Music</h1><div class="cb"><div id="pbw">${pbar(d,n)}</div><span id="pbn">${d} / ${n}</span></div><h2 class="hh">2027: twelve albums</h2><div class="alb">${AM.map((m,i)=>{const[t,a]=alb(i),k=AT.filter((_,j)=>S.tk[`album-${i}-${j}`]).length;return`<a href="#album-${i}" style="--k:${VC[i]}"><i>${disc(i)}</i><span>${m[0]}</span><b>${esc(t)||'To come'}</b><small>${esc(a)||m[4]}</small><em>${k} / 4</em></a>`}).join('')}</div><h2 class="hh">Talk about music</h2><div class="dist mu">${mo.map(m=>`<button class="c" data-m="${m}"><b>${M[m].n}</b>${dots('m-'+m)}</button>`).join('')}</div><div class="act" style="margin-top:14px"><button class="go b" data-run="music">Word run</button><button class="go b" data-clip="music">Music clips</button><button class="go b" data-go="week-w2">Four Songs</button></div><h2 class="hh">Songs to study</h2><div class="two">${TP.music.map(([h,rows,q,ar,id])=>{const k='music-'+sl(h);return`<div class="tp sg"><input type="checkbox" data-tk="${k}" aria-label="Done: ${h}" ${S.tk[k]?'checked':''}><details><summary><span>${h}${ar?`<em> - ${ar}</em>`:''}</span></summary>${rows.split('\n').map(x=>{const[p,z]=x.split('|');return`<div class="rw"><b>${p}</b><span>${z}</span></div>`}).join('')}<div class="rw q">${q}</div></details>${cover(h,id)}</div>`}).join('')}</div>`},
 album:()=>{const i=+location.hash.slice(7),m=AM[i],o=S.al[i]||{},[t,a]=alb(i),ks=AT.map((_,j)=>`album-${i}-${j}`),nt=(k,h,p)=>`<label class="nt"><b>${h}</b><textarea data-al="${k}" placeholder="${p}">${esc(o[k]||'')}</textarea></label>`;
  return`<div class="alh"><i>${disc(i)}</i><div><span>${m[0]} 2027</span><input data-al="t" value="${esc(t)}" placeholder="Album name" aria-label="Album name" maxlength="40"><input data-al="a" class="s" value="${esc(a)}" placeholder="Artist" aria-label="Artist" maxlength="40"></div><nav aria-label="Other months">${i?`<a href="#album-${i-1}">Previous</a>`:''}${i<11?`<a href="#album-${i+1}">Next</a>`:''}</nav></div>
  <div class="two"><section class="st"><h3>This month</h3><p><span class="dt">One step a week</span><span data-cnt="${ks.join(' ')}">${ks.filter(k=>S.tk[k]).length} / 4</span></p>${AT.map((x,j)=>ck(ks[j],x)).join('')}</section>
