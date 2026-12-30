@@ -28,6 +28,18 @@ p{margin:0}button{font:inherit;color:inherit;cursor:pointer;background:none;bord
 #drop.on{animation:drop 2.1s cubic-bezier(.3,1.3,.5,1)}@keyframes drop{0%,100%{transform:translateY(-110%)}22%,74%{transform:translateY(0)}}
 #web{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#web path{fill:none;stroke:#dfe8ff;stroke-opacity:.3;stroke-width:1.4}#web .rd{stroke-opacity:.5;stroke-width:2}#web .gd{stroke:var(--k);stroke-opacity:1;stroke-width:4;filter:drop-shadow(0 0 6px var(--k))}#web .cur{stroke:var(--k);stroke-opacity:.95;stroke-width:3}
 #crawl{position:absolute;left:0;top:0;width:52px;height:52px;margin:-26px;pointer-events:none;transition:transform .45s cubic-bezier(.4,0,.2,1)}#crawl i{position:absolute;inset:14px;border-radius:50%;background:#fff;border:5px solid var(--k);box-shadow:0 0 22px 4px var(--k)}
+
+.goal{margin-bottom:16px;--k:#ffc85c;border-color:rgba(255,200,92,.45)}.gh{display:flex;justify-content:space-between;align-items:center;gap:20px;white-space:nowrap}.gh span{color:var(--mid);font-weight:600}.gh h1{font-size:clamp(30px,4.600vw,54px)!important;margin:4px 0 8px!important}.gh p,.dn span{color:var(--dim)}.dn{text-align:right}.dn b{display:block;font:italic 700 clamp(44px,6vw,72px)/1 "Barlow Condensed",sans-serif;color:var(--mid)}.dn span{font-weight:500}
+.trk{display:grid;grid-template-columns:repeat(8,1fr);margin:24px 0 20px}.trk div{position:relative;display:grid;justify-items:center;gap:4px;white-space:nowrap;color:var(--dim)}.trk div::before{content:"";position:absolute;top:24px;right:50%;width:100%;height:4px;background:rgba(220,232,255,.2)}.trk div:first-child::before{display:none}.trk .ok::before,.trk .on::before{background:var(--mid)}
+.trk i{position:relative;z-index:1;width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:#10162c;border:3px solid rgba(220,232,255,.35);font:italic 700 24px/1 "Barlow Condensed",sans-serif}.trk i svg{width:26px;height:26px}.trk .ok i{background:var(--mid);border-color:var(--mid);color:#1c1204}.trk .on i{border-color:var(--mid);color:#fff;box-shadow:0 0 0 6px rgba(255,200,92,.2),0 0 26px rgba(255,200,92,.6)}.trk b{font:italic 700 20px/1.2 "Barlow Condensed",sans-serif;margin-top:4px}.trk .ok b,.trk .on b{color:#fff}.trk small{font-size:14px}
+.gn{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--edge);padding-top:18px}.gn p{display:flex;gap:14px;align-items:baseline;white-space:nowrap}.gn span,.gn em{color:var(--dim);font-style:normal}.gn b{font:italic 700 26px/1 "Barlow Condensed",sans-serif;color:var(--mid)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.trio .card{display:grid;grid-template-rows:30px 1fr 50px;gap:12px;min-height:258px;padding:20px 22px 14px;white-space:nowrap;background-image:none!important}.trio h2{font-size:26px}.trio h3{font:600 18px/1.3 Barlow,"Noto Sans TC",sans-serif;color:var(--zh)}.trio .card:not(:first-child){grid-template-rows:30px 24px 1fr 50px}.trio p{color:var(--dim);align-self:center}.trio p.g3{color:var(--good);font-weight:600}.trio .go{align-self:center;justify-self:start}
+.qs{display:grid;align-content:start}.qs div{display:grid;grid-template-columns:34px 1fr auto;align-items:center;height:44px;border-top:1px solid var(--edge)}.qs i{width:22px;height:22px;border:2px solid var(--dim);font:600 15px/18px Barlow,sans-serif;text-align:center}.qs b{font-weight:600;font-size:16px}.qs span{color:var(--dim)}.qs .ok i{background:var(--good);border-color:var(--good);color:#04261b}.qs .ok b{color:var(--dim)}
+.dq{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start}.dq button{height:44px;text-align:center;border:1px solid var(--edge);background:rgba(200,216,255,.1);font-weight:600;font-size:16px;overflow:hidden}.dq button:not(:disabled):hover{border-color:#fff;background:rgba(200,216,255,.25)}.dq .ok{background:var(--good);color:#04261b}.dq .no{background:var(--red);color:#1a0206}
+.cl{display:grid;gap:10px;align-content:start}.cl span{color:var(--dim)}.cl b{font-weight:600;font-size:16px}
+.cal{display:grid;gap:8px}.cal a{display:grid;grid-template-columns:44px 1fr auto;align-items:center;height:56px;padding:0 20px 0 8px;background:var(--glass);border:1px solid var(--edge);border-left:4px solid var(--k);color:inherit;text-decoration:none;white-space:nowrap}.cal a:hover{border-color:var(--k);background:color-mix(in srgb,var(--k) 25%,#0b1022)}.cal i{display:grid;place-items:center;color:var(--k)}.cal svg{width:24px;height:24px}.cal b{font-weight:600}.cal span{color:var(--k);font-weight:600}
+@media(max-width:980px){.trio{grid-template-columns:1fr}.trio .card{min-height:0}.trk b{font-size:15.5px}#pg .secs{columns:1}#pg .cs{grid-template-columns:1fr 1fr}#pg .ls{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.goal{padding:18px 14px}.gh{gap:8px}.gh h1{font-size:21px!important}.gh p,.dn span{font-size:14px}.dn b{font-size:34px}.dn span{font-size:0}.dn span::after{content:"days left";font-size:14px}.trk{grid-template-columns:repeat(4,1fr);row-gap:16px;margin:18px 0 16px}.trk i{width:44px;height:44px;font-size:21px}.trk div::before{top:20px}.trk div:nth-child(5)::before{display:none}.trk{margin-left:-8px;margin-right:-8px}.trk b{font-size:13px}.gn p{display:grid;gap:3px}.gn span{display:none}.gn em{font-size:15px}.cal a{grid-template-columns:36px 1fr auto;padding:0 10px 0 4px;font-size:14px}.cal span{font-size:13px}#pg .cs{grid-template-columns:1fr}#pg .ls{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -73,7 +85,7 @@ nav a[aria-current]{color:#fff;border-color:var(--red)}
 @media(max-width:720px){.tips{top:auto;bottom:auto;display:none}.mk i{width:42px;height:42px}.mk i svg{width:22px;height:22px}.mk span{font-size:17px;padding:5px 7px}.mk::before{height:90px}.brief h1{font-size:32px}}
 </style>
 <svg id="web" aria-hidden="true"></svg><div id="crawl"><i></i></div><div id="mks"></div><section class="brief" id="brief" aria-live="polite"></section>
-<div class="tips"><span><kbd>←</kbd> <kbd>→</kbd> choose</span><span><kbd>Enter</kbd> go</span><button id="rp">Replay intro</button></div>
+<div class="tips"><span><kbd>←</kbd> <kbd>→</kbd> choose</span><span><kbd>Enter</kbd> go</span></div>
 </main>
 
 <main id="page" hidden>
@@ -172,15 +184,6 @@ nav a[aria-current]{color:#fff;border-color:var(--red)}
 #lm{min-height:24px;color:#ff8a94!important;font-weight:600}
 </style>
 <form id="lf" autocomplete="off"><h1>SpiderGang</h1><p>Choose your player</p><div class="who2"><button type="button" data-u="skylar" aria-pressed="true"><div class="im" id="ls"></div><b>Skylar</b><span>Student</span></button><button type="button" data-u="kyle" aria-pressed="false"><div class="im" id="lk"></div><b>Kyle</b><span>Teacher</span></button></div><div class="pin"><input id="pw" type="password" inputmode="numeric" maxlength="4" placeholder="Password" aria-label="Password" autocomplete="off"><button class="go">Log in</button></div><p id="lm" role="alert"></p></form></div>
-<div id="fly" hidden>
-<style>
-#fly{position:fixed;inset:0;z-index:50;background:#070a16;transition:opacity .7s}#fly.out{opacity:0;pointer-events:none}
-#fly canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-#fly::before,#fly::after{content:"";position:absolute;left:0;right:0;height:9vh;background:#000;z-index:1}#fly::before{top:0}#fly::after{bottom:0}
-#fly p{position:absolute;left:0;right:0;bottom:15vh;text-align:center;font:italic 700 clamp(38px,7vw,84px)/1 "Barlow Condensed",sans-serif;color:#fff;text-shadow:0 0 40px rgba(255,120,90,.9);opacity:0;transition:opacity .5s,letter-spacing 1.4s;letter-spacing:.12em;z-index:2;white-space:nowrap}#fly p.on{opacity:1;letter-spacing:0}
-#fly button{position:absolute;right:20px;bottom:calc(9vh + 16px);z-index:3;height:44px;padding:0 18px;background:rgba(8,12,26,.8);border:1px solid var(--edge);font-weight:600}
-</style>
-<canvas id="fc" aria-hidden="true"></canvas><p id="ft">SpiderGang</p><button id="sk">Skip</button></div>
 <main id="play" hidden>
 <style>
 #play{position:relative}
@@ -647,7 +650,46 @@ K.abroad[1]=K.abroad[1].filter(w=>!['excused','make up','catch up on','extension
 const ORD='core names food campus abroad football holidays slang phrases texting music videos'.split(' ');
 // lessons: week, title, line, deck, missions, sections [title, rows]; a | splits a row in two
 const LS=[
-{id:'w2',w:'Week 02',t:'Four Songs',l:'Songs, a news story and key words',d:'core',m:['late'],s:[
+{id:'w1',w:'Lesson 01',t:'Syllabus',l:'Four phases, 24 topics, one plan',d:'names',m:['part1'],s:[
+['By the end, you can',`Introduce yourself
+Understand authentic English
+Hold a real conversation
+Express your own ideas
+Handle basic situations abroad`],
+['Every lesson',`Warm-up|recall the last lesson
+Speaking|the core of every lesson
+Listening|real clips and conversations
+Reading|short texts, 8 to 12 words
+Discussion|use the language freely
+Wrap-up|recap and preview`],
+['Phase 1: My life',`01 Self-Introduction|name, background, goals
+02 My School Life|subjects and classmates
+03 My Hobbies|music, movies, sports
+04 Family & Friends|describing people
+05 Food & Taiwan|dishes, taste, texture
+06 Review|free talk`],
+['Phase 2: Travel & culture',`07 Travel|trips and dream places
+08 Cities|describing and comparing
+09 Culture|customs and festivals
+10 Music|artists and opinions
+11 Movies & TV|plots and characters
+12 Review|a short presentation`],
+['Phase 3: News & society',`13 Technology|AI and smartphones
+14 Environment|climate issues
+15 Health|habits and lifestyle
+16 Animals & Nature|wildlife and pets
+17 Young People|school and social media
+18 Review|discuss a news story`],
+['Phase 4: Life abroad',`19 Why Study Abroad?|reasons and concerns
+20 Living Abroad|housing and transport
+21 Making Friends|small talk, saying no
+22 Real Life|restaurants and airports
+23 Opinions|agree, disagree, give reasons
+24 Final Presentation|a talk with questions`],
+['?Talk about it',`Which phase do you need most?
+Which lesson sounds the most fun?
+What should we add?`]]},
+{id:'w2',w:'Lesson 02',t:'Four Songs',l:'Songs, a news story and key words',d:'core',m:['late'],s:[
 ['The songs',`Lonely|fame without friends
 Perfect|growing up in love
 That Should Be Me|jealousy after a break-up
@@ -666,7 +708,7 @@ If I had known, I would have…|與過去事實相反`],
 Would you still listen if you disagreed?
 What's hardest about studying abroad?
 What would you change about school?`]]},
-{id:'w3',w:'Week 03',t:'About Me',l:'Names, goals, music, films and sport',d:'music',m:['repeat','part1'],s:[
+{id:'w3',w:'Lesson 03',t:'About Me',l:'Names, goals, music, films and sport',d:'music',m:['repeat','part1'],s:[
 ['Introduce yourself',`I go by Em.|平常用的名字
 My first language is Mandarin.|第一語言
 I'm learning English because…|說明動機
@@ -695,7 +737,7 @@ allegedly|據稱，尚未證實`],
 ['?Talk about it',`What do you do for fun?
 Who is your favorite artist, and why?
 Can you separate the art from the artist?`]]},
-{id:'w4',w:'Week 04',t:'Eating Out',l:'From booking a table to paying the bill',d:'food',m:['order'],s:[
+{id:'w4',w:'Lesson 04',t:'Eating Out',l:'From booking a table to paying the bill',d:'food',m:['order'],s:[
 ['Get a table',`I have a reservation under Lin.|用 under + 姓氏
 A table for two, please.|兩位
 How long is the wait?|要等多久
@@ -735,7 +777,7 @@ It's best with a braised egg.|你的建議`],
 ['?Talk about it',`Describe a dish without naming it.
 Compare steak in Taiwan and abroad.
 How do you complain and still be polite?`]]},
-{id:'w5',w:'Week 05',t:'Time Off',l:'In person, by email and on the phone',d:'campus',m:['timeoff'],s:[
+{id:'w5',w:'Lesson 05',t:'Time Off',l:'In person, by email and on the phone',d:'campus',m:['timeoff'],s:[
 ['Three steps',`Do you have a minute?|1 提早說
 I have a visa appointment.|2 簡短理由
 What should I catch up on?|3 提出計畫`],
@@ -758,7 +800,7 @@ Send it before class, not after.`],
 ['?Talk about it',`Tell your boss you can't work Saturday.
 Ask for an extension on an essay.
 Say it in person, then as an email.`]]},
-{id:'w6a',w:'Week 06',t:'My Name',l:'Tell a two-minute story about your name',d:'names',m:['part1'],s:[
+{id:'w6a',w:'Lesson 06',t:'My Name',l:'Tell a two-minute story about your name',d:'names',m:['part1'],s:[
 ['Sound more natural',`My father gave me this name.|My dad picked it out.
 I like my name very much.|I really love my name.
 People say my name wrong.|People butcher my name.
@@ -781,7 +823,7 @@ You can just call me…|叫我…就好`],
 ['?Talk about it',`Tell your name story in two minutes.
 Which name do you give at a café?
 Which naming tradition is the best?`]]},
-{id:'w6b',w:'Week 06',t:'Study Abroad',l:'Cities, majors, tests and visas',d:'abroad',m:['two','fly','gate'],s:[
+{id:'w6b',w:'Lesson 07',t:'Study Abroad',l:'Cities, majors, tests and visas',d:'abroad',m:['two','fly','gate'],s:[
 ['Explain your choice',`The main reason is that…|主要原因
 Another reason is…|另一個原因
 Compared to Toronto, Melbourne is…|比較
@@ -809,7 +851,7 @@ After school|visa, then fly`],
 ['?Talk about it',`Safety, cost or weather: what comes first?
 What do you want to major in, and why?
 Do you prefer big cities or small towns?`]]},
-{id:'w7',w:'Week 07',t:'Camp Proposal',l:'Convince your parents with a plan',d:'football',m:['parent'],s:[
+{id:'w7',w:'Lesson 08',t:'Camp Proposal',l:'Convince your parents with a plan',d:'football',m:['parent'],s:[
 ['Structure',`Why I want to do this|motivation
 The plan|who, when, where
 Budget and my request|money
@@ -825,7 +867,7 @@ A helper cancels|keep one backup`],
 ['?Talk about it',`Sell the camp in one minute.
 What could go wrong? What then?
 How will this help you apply to uni?`]]},
-{id:'w8',w:'Week 08',t:'Parent Session',l:'Present the camp, then answer questions',d:'football',m:['parent'],s:[
+{id:'w8',w:'Lesson 09',t:'Parent Session',l:'Present the camp, then answer questions',d:'football',m:['parent'],s:[
 ['On the pitch',`Pass! Over here!|傳球！這裡！
 My turn! Your turn!|輪到我！換你！
 Great shot!|射得好
@@ -844,7 +886,7 @@ Please ask me anything!`],
 How do you manage kids of all ages?
 Describe a time you showed leadership.
 What did you learn about yourself?`]]},
-{id:'w10',w:'Week 10',t:'Thanksgiving',l:'History, food and giving thanks',d:'holidays',m:['friends'],s:[
+{id:'w10',w:'Lesson 10',t:'Thanksgiving',l:'History, food and giving thanks',d:'holidays',m:['friends'],s:[
 ['The basics',`USA|fourth Thursday of November
 Canada|second Monday of October
 Also called|Turkey Day
@@ -863,10 +905,10 @@ giving back|help at a food bank`],
 I want to thank… for…
 Plan your own menu: one main, two sides.
 Some people mourn on this day. Why?`]]},
-{id:'w11a',w:'Week 11',t:'Slang',l:'40 words, and when to stop',d:'slang',m:['nocap'],all:1},
-{id:'w11b',w:'Week 11',t:'Phrases',l:'20 phrases people really say',d:'phrases',m:['less'],all:1},
-{id:'w11c',w:'Week 11',t:'Texting',l:'40 short forms for chats',d:'texting',m:['chat'],all:1},
-{id:'w13',w:'Week 13',t:'Christmas',l:'Traditions, phrases, around the world',d:'holidays',m:['elephant','boxing'],s:[
+{id:'w11a',w:'Lesson 11',t:'Slang',l:'40 words, and when to stop',d:'slang',m:['nocap'],all:1},
+{id:'w11b',w:'Lesson 12',t:'Phrases',l:'20 phrases people really say',d:'phrases',m:['less'],all:1},
+{id:'w11c',w:'Lesson 13',t:'Texting',l:'40 short forms for chats',d:'texting',m:['chat'],all:1},
+{id:'w13',w:'Lesson 14',t:'Christmas',l:'Traditions, phrases, around the world',d:'holidays',m:['elephant','boxing'],s:[
 ['Three days',`24 December|Christmas Eve
 25 December|presents and a long meal
 26 December|Boxing Day`],
@@ -988,26 +1030,26 @@ chorus|say the feeling
 bridge|change the view`,'What is your song really about?']]};
 const FT=[['Dec 2026','Plan',['Finish the proposal','Get your parents to say yes','Set the price and spots','Plan all 12 classes','Put the website online']],['Jan 2027','Set up',['Visit and book a venue','Find an indoor rain venue','Choose the meeting point and route','Find two or three helpers','Set the final dates']],['Feb to Mar 2027','Safety and admin',['Decide on insurance','Pack a first-aid kit','Learn basic first aid','Make the sign-up form','Set up payment and records','Finish the parent handbook']],['Mar 2027','Get the word out',['Open IG, Threads and LINE','Design the poster','Film three to five short videos','Make a Google Business Profile']],['Apr to May 2027','Sign-up',['Open sign-up','Put up posters near schools','Post in local parent groups','Run free trial day 1','Run free trial day 2']],['May to Jun 2027','Teaching prep',['Finish the 12 lesson plans','Test the games with kids','Practise English instructions','Borrow or buy equipment','Order shirts, certificates and gifts','Print word cards and worksheets']],['Jun 2027','Before camp',['Close sign-up','Split groups and two teams','Send the welcome pack','Coach meeting and safety drill','Print emergency contacts','Check the safety list']],['Jul 2027','Run it',['Run the camp','Send updates after every class','Big match and graduation']],['Aug 2027','After camp',['Ask parents for feedback','Close the accounts','Sort photos and videos','Review and plan next time']]];
 const IP=[
-['Jan to Feb','Know your level',['Learn the test format','Speaking Part 1: extend answers'],['Take one full sample test','Write down your four scores','Listen to 10 minutes of news a day']],
-['Mar to Apr','Build the base',['Speaking Part 2: cue cards','Reading: skim, then scan'],['Listening Parts 1 and 2','Two reading passages a week','Record one cue card a week','Learn 20 topic words a week']],
-['May to Jun','Learn to write',['Writing Task 1: describe a chart','Writing Task 2: plan an essay'],['One Task 1 every week','One Task 2 every two weeks','Reading: True, False, Not Given','Keep a list of your mistakes']],
-['Jul','Work on speed',['Speaking Part 3: go deeper','Fix your three weakest points'],['Listening Parts 3 and 4','Reading: 60 minutes, 3 passages','Writing: 60 minutes, 2 tasks']],
-['Aug','Test month',['Full speaking mock','Go over the last mock test'],['Three full mock tests','Book the test and check your ID','Take the real test']],
-['Feb to Mar 2028','Second chance',['Decide: one skill or all four?'],['Check schools accept a retake','Retake only if you need it']]];
+['Jan to Apr 2027','Know the test',['Learn the test format','Speaking Part 1: extend answers'],['Take one full sample test','Write down your four scores','Listen to one short clip a week']],
+['May to Aug 2027','Build the base',['Speaking Part 2: cue cards','Reading: skim, then scan'],['Listening Parts 1 and 2','One reading passage a week','Record two cue cards a month']],
+['Sep to Dec 2027','Learn to write',['Writing Task 1: describe a chart','Writing Task 2: plan an essay'],['Two Task 1 answers a month','One Task 2 essay a month','Keep a list of your mistakes']],
+['Jan to Mar 2028','Work on speed',['Speaking Part 3: go deeper','Fix your three weakest points'],['Listening Parts 3 and 4','Reading: 60 minutes, 3 passages','Writing: 60 minutes, 2 tasks']],
+['Apr 2028','First test',['Full speaking mock','Go over the last mock test'],['Two full mock tests','Book the test and check your ID','Take the real test']],
+['May to Jun 2028','Second chance',['Decide: one skill or all four?'],['Check schools accept a retake','Retake only if you need it']]];
 const AP=[
-['Jan to Mar 2027','Find schools',['Pick two or three majors','Shortlist six schools','Read the entry rules for Taiwan','Compare cost, city and course']],
+['Jan to Mar 2027','Find schools',['Pick two or three majors','Shortlist six schools','Read the entry rules for Taiwan','Choose direct entry or foundation','Compare cost, city and course']],
 ['Mar to Jun 2027','School records',['Ask for transcripts in English','Keep your grade average up','List activities and awards','Check your passport expiry date']],
 ['Jun to Aug 2027','Personal statement',['Answer the three questions','Tell the football camp story','Get feedback and rewrite','Finish the final draft']],
 ['Aug to Sep 2027','Letters',['Choose two teachers','Give them your highlights','Ask at least a month early','Send a thank-you note']],
-['Aug 2027 to Jan 2028','Tests',['Take IELTS','Take the GSAT','Send your scores']],
 ['Sep 2027 to Mar 2028','Apply',['UK: make a UCAS account','UK: send before mid-January','Australia: apply to each school','Apply for a foundation year if needed']],
+['Apr to Jun 2028','Tests',['Take IELTS','Send your scores']],
 ['Mar to Jun 2028','Offers',['Compare your offers','Read the conditions','Accept one with your parents','Get your graduation certificate']],
 ['After the offer','Visa',0],
 ['Last two months','Before you go',['Find housing','Book flights','Pack documents in hand luggage','Plan your first week']]];
 const VI={au:['Australia','Student visa (subclass 500)',['Accept the offer','Receive your CoE','Buy health cover (OSHC)','Answer the Genuine Student questions','Prepare funds and English proof','Apply online in ImmiAccount'],'https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500','studyaustralia.gov.au'],
 uk:['UK','Student visa',['Accept the offer','Receive your CAS number','Prepare proof of funds','Under 18: get parental consent','Check if you need a TB test','Apply within 6 months of the CAS'],'https://www.gov.uk/student-visa','gov.uk/student-visa'],
 us:['USA','F-1 student visa',['Accept the offer','Receive your Form I-20','Pay the SEVIS I-901 fee','Fill in Form DS-160','Book and attend the interview','Bring I-20, receipts and funds proof'],'https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html','travel.state.gov']};
-const SC=[['University of Melbourne','Australia: diploma, GPA and GSAT','https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/entry-requirements/recognised-international-qualifications/taiwan-entry-requirements'],['RMIT University','Australia: diploma, GSAT listed','https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/taiwan'],['Monash College','Australia: foundation or diploma','https://www.monashcollege.edu.au/study/courses/foundation-year/fy-data/2025/mufy-country-data/academic-entry-requirements-by-country2/taiwan'],['University of Edinburgh','UK: foundation year for most','https://www.ed.ac.uk/studying/international/country/asia/taiwan'],['University of Sheffield','UK: foundation year first','https://www.sheffield.ac.uk/international/countries/asia/east-asia/taiwan/entry2'],['Cardiff University','UK: 75% and foundation','https://cardiff.ac.uk/study/international/your-country/asia/taiwan/entry-requirements']];
+const SC=[['University of Melbourne','Australia: foundation, SAT or AP','https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/entry-requirements/recognised-international-qualifications/taiwan-entry-requirements'],['RMIT University','Australia: foundation or diploma','https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/taiwan'],['Monash College','Australia: foundation or diploma','https://www.monashcollege.edu.au/study/courses/foundation-year/fy-data/2025/mufy-country-data/academic-entry-requirements-by-country2/taiwan'],['University of Edinburgh','UK: foundation year for most','https://www.ed.ac.uk/studying/international/country/asia/taiwan'],['University of Sheffield','UK: foundation year first','https://www.sheffield.ac.uk/international/countries/asia/east-asia/taiwan/entry2'],['Cardiff University','UK: 75% and foundation','https://cardiff.ac.uk/study/international/your-country/asia/taiwan/entry-requirements']];
 const SS=['Interested','Checking rules','Applying','Submitted','Offer','Not for me'];
 const PQ=['Why do you want to study this subject?','How have your studies prepared you?','What else have you done, and why does it help?'];
 const LT=`Dear Ms. ______,
@@ -1023,7 +1065,7 @@ If you are too busy, I completely understand. Thank you for your time.
 Best regards,
 ______`;
 const CO={
-daily:['Daily English','Talk to anyone, handle anything',['w3','w4','w5','w6a','w11a','w11b','w11c']],
+daily:['Daily English','Talk to anyone, handle anything',['w1','w3','w4','w5','w6a','w11a','w11b','w11c']],
 abroad:['Study Abroad','From first search to boarding',['w6b']],
 ielts:['IELTS','One class a week, the rest at home',[]],
 football:['Football Camp','Plan it, open it, run it',['w7','w8']],
@@ -1049,7 +1091,7 @@ visa};
 const course=c=>{const[n,l,ls]=CO[c],[d,t]=prog(c),lead=`<h1 class="sm">${ic(c)}${n}</h1><div class="cb"><div id="pbw">${pbar(d,t)}</div><span id="pbn">${d} / ${t}</span></div>`,taught=ls.length?`<h2 class="hh">Taught in class</h2><div class="ls">${ls.map(k=>lcard(LS.find(x=>x.id===k))).join('')}</div>`:'';
  if(TP[c])return lead+taught+`<h2 class="hh">Coming up</h2><div class="two">${TP[c].map(([h,rows,q])=>{const k=c+'-'+sl(h);return`<div class="tp"><input type="checkbox" data-tk="${k}" aria-label="Done: ${h}" ${S.tk[k]?'checked':''}><details><summary>${h}</summary>${rows.split('\n').map(x=>{const[p,z]=x.split('|');return`<div class="rw"><b>${p}</b><span>${z}</span></div>`}).join('')}<div class="rw q">${q}</div></details></div>`}).join('')}</div>`;
  if(c==='football')return lead+`<h2 class="hh">Getting ready</h2><div class="two eq">${FT.map(([dt,h,ts])=>stage(dt,h,ts.map(x=>'football-'+sl(x)),ts.map(x=>ck('football-'+sl(x),x)).join(''))).join('')}</div>`+taught+`<h2 class="hh">Camp website</h2><div id="camp" title="Kick &amp; Speak camp website"><a class="lk" href="https://claude.ai/artifact/2RKKnyrbzTrr5nv8JYTzmw" target="_blank" rel="noopener">Open the Kick &amp; Speak website</a></div>`;
- if(c==='ielts')return lead+`<div class="box2"><p>First test in late August 2027, before the last school year gets busy. Results stay valid for two years.</p></div><h2 class="hh">A normal week</h2><div class="wkp">${[['Mon','Listening'],['Tue','Reading'],['Wed','Class'],['Thu','Writing'],['Fri','Speaking'],['Sat','Review'],['Sun','Rest']].map(x=>`<div class="${x[1]==='Class'?'on':''}"><b>${x[0]}</b>${x[1]}</div>`).join('')}</div><h2 class="hh">2027 plan</h2><div class="two">${IP.map(([dt,h,a,b],i)=>{const K2=t=>'ielts-'+i+'-'+sl(t);return stage(dt,h,[...a,...b].map(K2),`<h4>In class</h4>${a.map(t=>ck(K2(t),t)).join('')}<h4>At home, 25 minutes a day</h4>${b.map(t=>ck(K2(t),t)).join('')}`)}).join('')}</div>`;
+ if(c==='ielts')return lead+`<div class="box2"><p>First test in April 2028, with May and June free for a retake. Results stay valid for two years.</p></div><h2 class="hh">A normal week</h2><div class="wkp">${[['Mon','Rest'],['Tue','Listening'],['Wed','Class'],['Thu','Rest'],['Fri','Reading'],['Sat','Rest'],['Sun','Speaking']].map(x=>`<div class="${x[1]==='Class'?'on':''}"><b>${x[0]}</b>${x[1]}</div>`).join('')}</div><h2 class="hh">Plan to April 2028</h2><div class="two">${IP.map(([dt,h,a,b],i)=>{const K2=t=>'ielts-'+i+'-'+sl(t);return stage(dt,h,[...a,...b].map(K2),`<h4>In class</h4>${a.map(t=>ck(K2(t),t)).join('')}<h4>At home, 15 minutes, three days a week</h4>${b.map(t=>ck(K2(t),t)).join('')}`)}).join('')}</div>`;
  const g=app[S.app]?S.app:'plan';return lead+`<div class="tabs t3" style="--n:6">${ATAB.map(x=>`<button data-app="${x[0]}" aria-pressed="${x[0]===g}">${x[1]}</button>`).join('')}</div>${app[g]()}`+(g==='plan'?taught:'')};
 
 const KC={daily:'#ffc85c',abroad:'#5cc8ff',ielts:'#b79bff',football:'#5fe09a',culture:'#ff9a62',music:'#ff7ab5'};
@@ -1073,90 +1115,7 @@ const pickC=c=>{S.dist=c;save();crawl(c);document.querySelectorAll('.mk').forEac
 const city=()=>{const m=innerWidth<=720;webDraw();$('mks').innerHTML=CK.map(c=>{const p=MP[c],[d,n]=prog(c);return`<button class="mk" data-k="${c}" style="--k:${KC[c]};left:${m?p[2]:p[0]}%;top:${m?p[3]:p[1]}%"><i>${ic(c)}</i><span>${CO[c][0]}</span><small>${d} / ${n}</small></button>`}).join('');
  document.querySelectorAll('.mk').forEach(b=>{b.onclick=()=>pickC(b.dataset.k);b.onpointerenter=e=>{if(e.pointerType==='mouse')pickC(b.dataset.k)};b.onfocus=()=>pickC(b.dataset.k)});pickC(CO[S.dist]?S.dist:'daily')};
 
-/* arrival: a hooded courier dives off a roof and swings through the streets on a neon cable */
-let flown=false,flying=null;
-const lib=()=>window.THREE?Promise.resolve():new Promise((ok,no)=>{const e=document.createElement('script');e.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';e.onload=ok;e.onerror=no;document.head.append(e);setTimeout(no,6000)});
-const land=()=>{if(!flying)return;const f=flying;flying=null;$('fly').classList.add('out');setTimeout(()=>{cancelAnimationFrame(f.raf);f.kill?.();if(!flying)$('fly').hidden=true},700)};
-const fly=async()=>{flown=true;if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const me=flying={};$('fly').hidden=false;$('fly').classList.remove('out');$('ft').className='';
- try{await lib();if(flying!==me)return;const T=THREE,cv=$('fc'),R=new T.WebGLRenderer({canvas:cv,antialias:true});R.setPixelRatio(Math.min(1.5,devicePixelRatio||1));
- const sc=new T.Scene(),cam=new T.PerspectiveCamera(66,1,.1,900);let sd=23;const rnd=()=>(sd=sd*16807%2147483647)/2147483647,pick=a=>a[rnd()*a.length|0],V=(x,y,z)=>new T.Vector3(x,y,z),cl=(x,a,b)=>Math.min(b,Math.max(a,x)),D=Math.PI/180;
- const size=()=>{const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};size();addEventListener('resize',size);
- me.kill=()=>{removeEventListener('resize',size);sc.traverse(o=>{o.geometry?.dispose();[].concat(o.material||[]).forEach(m=>{m.map?.dispose();m.dispose()})});sc.background?.dispose?.();R.dispose()};
- const mk=(w,h,fn)=>{const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.anisotropy=4;return t};
- // golden-hour sky and light
- sc.background=mk(16,512,(c,w,h)=>{const g=c.createLinearGradient(0,0,0,h);[[0,'#2c62b4'],[.3,'#6fa0d8'],[.44,'#f0c49a'],[.52,'#ffd9a0'],[1,'#e9a877']].forEach(x=>g.addColorStop(...x));c.fillStyle=g;c.fillRect(0,0,w,h)});
- sc.fog=new T.Fog('#f0bf95',70,430);sc.add(new T.HemisphereLight('#cfe2ff','#8a6048',.78));const sl=new T.DirectionalLight('#ffdcae',.85);sl.position.set(-.7,.8,.75);sc.add(sl);
- const lam=(c,o)=>new T.MeshLambertMaterial({color:c,...o}),put=(g,m,x,y,z)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);sc.add(o);return o};
- // facades: 4 bays by 4 floors per tile
- const fac=[['#a5533c','#8c4431','#e6cfae'],['#c08a5e','#a87449','#f0dfc2'],['#7d4a3a','#6a3d30','#cdb394'],['#b9a48a','#a28d74','#f2e8d6'],['#5f86a8','#4d7294','#a9cbe2']].map(([a,b,f],k)=>{const t=mk(256,256,(c,w,h)=>{c.fillStyle=a;c.fillRect(0,0,w,h);if(k<4){c.fillStyle=b;for(let y=0;y<h;y+=6)for(let x=(y/6%2)*7;x<w;x+=14)if(rnd()<.45)c.fillRect(x,y,12,4)}for(let y=0;y<4;y++){if(k<4){c.fillStyle=f;c.globalAlpha=.5;c.fillRect(0,y*64+60,w,4);c.globalAlpha=1}for(let x=0;x<4;x++){const X=x*64+(k===4?3:16),Y=y*64+(k===4?3:11),W=k===4?58:32,H=k===4?56:42;c.fillStyle=f;c.fillRect(X-3,Y-3,W+6,H+7);const g=c.createLinearGradient(X,Y,X+W,Y+H),q=rnd();g.addColorStop(0,q<.2?'#ffe0a0':'#8fb6d8');g.addColorStop(.5,q<.2?'#f0b868':'#3f5c7c');g.addColorStop(1,'#24364e');c.fillStyle=g;c.fillRect(X,Y,W,H);c.fillStyle=f;if(k<4)c.fillRect(X,Y+H/2-1,W,3)}}});t.wrapS=t.wrapT=T.RepeatWrapping;return lam('#ffffff',{map:t})});
- const shop=(()=>{const t=mk(512,64,(c,w,h)=>{c.fillStyle='#2a2322';c.fillRect(0,0,w,h);for(let i=0;i<4;i++){const x=i*128;c.fillStyle=['#1f6f5c','#b8432f','#2e4f8a','#c98a2b'][i];c.fillRect(x+4,4,120,16);c.fillStyle='#ffe2ac';c.fillRect(x+8,24,72,34);c.fillStyle='#6c8ba6';c.fillRect(x+88,24,30,40)}});t.wrapS=T.RepeatWrapping;return lam('#ffffff',{map:t})})();
- const roofM=lam('#6b5a52'),trim=lam('#e2cdb0'),B=[];
- const box=(x,z,w,d,h,m)=>{const g=new T.BoxGeometry(w,h,d),u=g.attributes.uv;for(let i=0;i<24;i++){const f=i>>2;if(f===2||f===3)continue;u.setXY(i,u.getX(i)*Math.max(1,Math.round((f<2?d:w)/12)),u.getY(i)*Math.max(1,Math.round(h/13)))}return put(g,[m,m,roofM,roofM,m,m],x,h/2,z)};
- const F=15,LEN=560;for(const s of[-1,1]){let z=36;while(z>-LEN){const gap=((-z)%110+110)%110;if(gap>92){z-=20;continue}const d=Math.min(16+rnd()*12,110-gap),w=20,h=42+rnd()*rnd()*60,m=pick(fac);box(s*(F+w/2),z-d/2,w,d-.05,h,m);const u=new T.BoxGeometry(.5,4.4,d-.2),q=u.attributes.uv;for(let i=0;i<24;i++)q.setX(i,q.getX(i)*Math.max(1,Math.round(d/18)));put(u,shop,s*(F-.1),2.2,z-d/2);put(new T.BoxGeometry(1.4,.9,d),trim,s*(F-.1),h-.2,z-d/2);if(rnd()<.6)put(new T.BoxGeometry(.7,.35,d),trim,s*(F-.1),13,z-d/2);B.push([s,z,z-d,h]);z-=d}
-  for(let z=30;z>-LEN;z-=34)box(s*(56+rnd()*14),z,26,26,60+rnd()*90,pick(fac));}
- for(let i=0;i<13;i++)box((i-6)*30,-LEN-40-rnd()*40,28,28,50+rnd()*120,pick(fac));
- // street
- const L2=LEN+120,road=put(new T.PlaneGeometry(400,L2),lam('#565457'),0,0,-L2/2+80);road.rotation.x=-Math.PI/2;
- for(const s of[-1,1]){for(let z=36;z>-LEN;z-=110)put(new T.BoxGeometry(5,.25,92),lam('#b7aca0'),s*12.6,.12,z-46-((36%110)?-36+36:0));}
- const inst=(g,m,n,fn)=>{const o=new T.InstancedMesh(g,m,n),M4=new T.Object3D();for(let i=0;i<n;i++){M4.position.set(0,0,0);M4.rotation.set(0,0,0);M4.scale.set(1,1,1);fn(i,M4,c=>o.setColorAt(i,new T.Color(c)));M4.updateMatrix();o.setMatrixAt(i,M4.matrix)}o.frustumCulled=false;sc.add(o);return o};
- const wh=new T.MeshLambertMaterial({color:'#efe9dc'});inst(new T.BoxGeometry(.18,.03,3),wh,110,(i,o)=>o.position.set((i%2?1:-1)*3.4,.03,40-(i>>1)*11));inst(new T.BoxGeometry(.22,.03,560),new T.MeshLambertMaterial({color:'#e8b23c'}),2,(i,o)=>o.position.set(i?.25:-.25,.03,-240));
- inst(new T.BoxGeometry(.9,.03,4),wh,84,(i,o)=>o.position.set(-9.6+(i%14)*1.48,.04,-54.500-(i/14|0)*110));
- const TR=64,tz=i=>28-(i>>1)*17-(i%2)*6;inst(new T.CylinderGeometry(.13,.2,3.6,6),lam('#5a4030'),TR,(i,o)=>o.position.set((i%2?1:-1)*11.2,1.8,tz(i)));inst(new T.IcosahedronGeometry(1.7,1),lam('#ffffff'),TR*3,(i,o,c)=>{const j=i/3|0,k=i%3;o.position.set((j%2?1:-1)*11.2+(k-1)*.8,4.3+(k===1?1:0),tz(j)+(rnd()-.5));o.scale.setScalar(.8+rnd()*.35);c(pick(['#d99a2f','#c97a26','#8f9a35','#e0b040']))});
- const CN=46,cz=i=>34-(i>>1)*21-(i%2)*8,col=[...Array(CN)].map(()=>pick(['#e8e4dc','#27415f','#b63a2e','#e5b02f','#3a3d42','#7e9aa8']));const cx=i=>(i%2?1:-1)*(i%3?8.7:5.200);inst(new T.BoxGeometry(1.9,.75,4.4),lam('#ffffff'),CN,(i,o,c)=>{o.position.set(cx(i),.75,cz(i));c(col[i])});inst(new T.BoxGeometry(1.65,.65,2.3),lam('#31455a'),CN,(i,o)=>o.position.set(cx(i),1.4,cz(i)+.2));inst(new T.BoxGeometry(1.6,.14,.06),new T.MeshBasicMaterial({color:'#ff5a48'}),CN,(i,o)=>o.position.set(cx(i),.9,cz(i)+2.22));inst(new T.CylinderGeometry(.36,.36,2,10),lam('#17181c'),CN*2,(i,o)=>{const j=i>>1;o.position.set(cx(j),.38,cz(j)+(i%2?1.4:-1.4));o.rotation.z=Math.PI/2});
- // opening rooftop
- const TOP=78;box(0,64,30,58,TOP,fac[0]);put(new T.BoxGeometry(31,.8,1),trim,0,TOP-.1,35.2);put(new T.BoxGeometry(5,3,5),lam('#8c5a45'),-9,TOP+1.5,60);put(new T.CylinderGeometry(2,2,4,12),lam('#7a5238'),9.500,TOP+4.500,52);put(new T.ConeGeometry(2.4,1.6,12),lam('#5b4a44'),9.500,TOP+7.300,52);for(const[x,z]of[[8.300,51],[10.700,51],[8.300,53],[10.700,53]])put(new T.CylinderGeometry(.1,.1,2.600,5),lam('#40302a'),x,TOP+1.300,z);
- const glo=new T.Sprite(new T.SpriteMaterial({map:mk(256,256,c=>{const g=c.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,'rgba(255,250,228,1)');g.addColorStop(.14,'rgba(255,232,180,.85)');g.addColorStop(1,'rgba(255,200,130,0)');c.fillStyle=g;c.fillRect(0,0,256,256)}),fog:false,depthWrite:false,transparent:true}));glo.scale.set(420,420,1);glo.position.set(30,120,-780);sc.add(glo);
- // wind streaks
- const wg=new T.BufferGeometry(),wa=[];for(let i=0;i<260;i++){const x=(rnd()-.5)*24,y=2+rnd()*60,z=30-rnd()*LEN;wa.push(x,y,z,x,y,z-3.500)}wg.setAttribute('position',new T.Float32BufferAttribute(wa,3));const wind=new T.LineSegments(wg,new T.LineBasicMaterial({color:'#ffffff',transparent:true,opacity:.0}));sc.add(wind);
- // flight plan: run, dive, then swing and release, worked out ahead of time
- const DT=1/120,G=36,K=[];{let y=TOP,z=50,vy=0,vz=-14,t=0,ph='run',n=0,a=null,x=0,vx=0,t0=0,sx=0;const go=(q)=>{ph=q;t0=t};
-  while(t<16){if(ph==='run'){z+=vz*DT;if(z<35.5){vy=9;vz=-17;go('dive')}}
-   else if(ph==='swing'){const c=a,sp0=Math.hypot(vy,vz);const v2=Math.max(480,sp0*sp0-2*G*(vy*DT)+(vy>0?500*DT:0)),sp=Math.sqrt(v2);let th=Math.atan2(z-c.z,c.y-y);th-=sp/c.L*DT;y=c.y-Math.cos(th)*c.L;z=c.z+Math.sin(th)*c.L;vy=-Math.sin(th)*sp;vz=-Math.cos(th)*sp;sx=c.s*5;const el=Math.atan2(vy,-vz);if(el>(n===3?52:40)*D){const q=n===3?42:32;vy=Math.sin(el)*q;vz=-Math.cos(el)*q;go(n===3?"end":"air")}}
-   else{vy-=(ph==='end'?17:G)*DT;y+=vy*DT;z+=vz*DT;if(ph==='air'||ph==='dive'){const el=Math.atan2(vy,-vz),low=ph==='dive'?y<31:el<-35*D;if(low){n++;const s=n%2?1:-1,sp=Math.hypot(vy,vz),ny=-vz/sp,nz=vy/sp;const L=cl((y-5.5)/(1-ny),15,34);a={s,L,y:y+ny*L,z:z+nz*L,n};let vz2=a.z;const b=B.filter(b=>b[0]===s).map(b=>[Math.abs(cl(vz2,b[2]+1,b[1]-1)-vz2),b]).sort((p,q)=>p[0]-q[0])[0][1];a.P=V(s*(F-.4),Math.min(a.y,b[3]-1.500),cl(vz2,b[2]+1,b[1]-1));go('swing')}}
-    if(ph==='end'&&t-t0>1.9)break}
-   vx+=((sx-x)*7-vx*4.200)*DT;x+=vx*DT;K.push({x,y,z,vx,vy,vz,ph,a:ph==='swing'?a:null,n,q:t-t0,t});t+=DT}}
- const swings=[];K.forEach((k,i)=>{if(k.a&&(!K[i-1]||K[i-1].a!==k.a))swings.push({a:k.a,t0:k.t,t1:k.t});if(k.a)swings[swings.length-1].t1=k.t});const END=K[K.length-1].t;
- // the runner: original courier with a hooded jacket, backpack and wrist launcher
- const H=new T.Group();sc.add(H);const jac=lam('#f2b134'),jd=lam('#c98a1e'),pan=lam('#2b2f3d'),glv=lam('#1b1d27'),shoe=lam('#f4f1ea'),bag=lam('#3f5a52'),neon=new T.MeshBasicMaterial({color:'#3ff0d8'});
- const cap=(q,w)=>{const p=[];for(let i=0;i<=6;i++){const a=-Math.PI/2+i*Math.PI/12;p.push(new T.Vector2(Math.cos(a)*q,-.5+Math.sin(a)*q*.9))}for(let i=0;i<=6;i++){const a=i*Math.PI/12;p.push(new T.Vector2(Math.cos(a)*w,.5+Math.sin(a)*w*.9))}return new T.LatheGeometry(p,14)};
- const UP=V(0,1,0),t1=V(0,0,0),bone=(q,w,m)=>{const o=new T.Mesh(cap(q,w),m);H.add(o);return o},lay=(o,a,b)=>{t1.copy(b).sub(a);const L=t1.length();o.position.copy(a).addScaledVector(t1,.5);o.scale.set(1,L,1);o.quaternion.setFromUnitVectors(UP,t1.divideScalar(L))};
- const part=(g,m,p=H)=>{const o=new T.Mesh(g,m);p.add(o);return o};
- const b0=bone(.155,.215,jac),hip=bone(.15,.16,pan),up_=[0,1].map(()=>bone(.085,.07,jac)),lo_=[0,1].map(()=>bone(.07,.052,jd)),th_=[0,1].map(()=>bone(.115,.085,pan)),sh_=[0,1].map(()=>bone(.083,.055,pan));
- const hands=[0,1].map(()=>part(new T.SphereGeometry(.068,10,8),glv)),cuff=[0,1].map(()=>part(new T.TorusGeometry(.066,.02,6,16),neon)),feet=[0,1].map(()=>{const o=new T.Group();H.add(o);const a=part(new T.BoxGeometry(.12,.09,.29),shoe,o);a.position.set(0,-.03,-.07);const b=part(new T.BoxGeometry(.13,.03,.31),glv,o);b.position.set(0,-.085,-.07);const n=part(new T.BoxGeometry(.05,.05,.015),neon,o);n.position.set(0,-.02,.08);return o});
- const HD=new T.Group();H.add(HD);part(new T.SphereGeometry(.15,18,14),jac,HD).scale.set(1,1.16,1.08);const hc=part(new T.SphereGeometry(.13,16,12),jd,HD);hc.position.set(0,-.09,.05);hc.scale.set(1.15,.6,1.05);const mask=part(new T.SphereGeometry(.128,16,12),glv,HD);mask.position.set(0,-.01,-.055);const vis=part(new T.BoxGeometry(.17,.035,.03),neon,HD);vis.position.set(0,.015,-.178);
- const BP=new T.Group();H.add(BP);part(new T.BoxGeometry(.3,.38,.15),bag,BP);const fl=part(new T.BoxGeometry(.31,.12,.17),lam('#2e443e'),BP);fl.position.y=.15;const st=part(new T.BoxGeometry(.2,.025,.01),neon,BP);st.position.set(0,-.05,.08);
- const scarf=[];for(let i=0;i<9;i++){const o=new T.Mesh(new T.BoxGeometry(.13-i*.008,.02,.17),neon);sc.add(o);scarf.push({o,p:V(0,TOP,74)})}
- const line=new T.Mesh(new T.CylinderGeometry(.028,.028,1,6),neon),hook=new T.Mesh(new T.OctahedronGeometry(.28),neon);line.frustumCulled=false;sc.add(line,hook);
- const blob=put(new T.CircleGeometry(.7,20),new T.MeshBasicMaterial({color:'#000000',transparent:true,opacity:.3,depthWrite:false}),0,.06,0);blob.rotation.x=-Math.PI/2;
- // pose = [body pitch, spine, then for left and right: arm pitch, arm out, elbow, hip pitch, hip out, knee]
- const PO={leap:[12,8,150,30,20,75,8,-95,-60,40,30,-35,6,-25],dive:[128,-6,-28,24,6,-8,5,-8,-28,24,6,4,5,-20],down:[0,-4,40,34,40,-28,8,-42,40,34,40,-10,8,-60],low:[0,14,30,46,50,62,10,-92,30,46,50,38,10,-100],rise:[0,-6,-20,48,25,74,9,-28,-20,48,25,52,9,-55],tuck:[0,34,62,22,75,112,8,-128,62,22,75,108,8,-126],wide:[34,-14,20,86,12,-30,14,-34,20,86,12,8,14,-52],end:[14,-16,172,30,10,-16,9,-22,-30,60,20,32,9,-70]};
- const cur=PO.leap.slice();let spin=0,yaw=0,roll=0,pit=0,last=0,sim=0,off=V(0,2,6),fov=66,lk=null;
- const dir=(p,o,s)=>V(s*Math.sin(o*D),-Math.cos(o*D)*Math.cos(p*D),-Math.cos(o*D)*Math.sin(p*D)),tmp=V(0,0,0),hp=V(0,0,0),qi=new T.Quaternion();
- const step=(dt)=>{sim=Math.min(END,sim+dt);const k=K[Math.min(K.length-1,sim/DT|0)],p=V(k.x,k.y,k.z),vel=V(k.vx,k.vy,k.vz),el=Math.atan2(k.vy,-k.vz)/D;let po,rate=9,P=0,sp=0,yw=0;
-  if(k.ph==='run'){const c=sim*13,s=Math.sin(c),e=Math.cos(c);po=[17,8,-s*52,12,82,s*56,3,-52+e*-44,s*52,12,82,-s*56,3,-52+e*44];rate=40;P=po[0];p.y+=.92+Math.abs(Math.cos(c))*.09}
-  else{const lift=.92*Math.max(0,1-k.q*(k.ph==='dive'?1.5:99));p.y+=lift;if(k.ph==='dive'){po=k.q<.42?PO.leap:PO.dive;P=po[0];rate=k.q<.42?12:5;if(sim>swings[0].t0-.35){po=PO.down;P=50;rate=7}}
-   else if(k.ph==='swing'){const a=k.a,ra=Math.atan2(k.z-a.z,a.y-k.y)/D;po=el<-14?PO.down:el<16?PO.low:PO.rise;P=ra*.75;rate=9}
-   else if(k.ph==='air'){const nx=swings.find(s=>s.t0>sim),T_=nx?nx.t0-sim+k.q:1,u=cl(k.q/(T_*.8),0,1),e=u*u*(3-2*u);if(k.n%2){po=u<.78?PO.tuck:PO.down;sp=-360*e;P=10+20*u}else{po=u<.85?PO.wide:PO.down;yw=360*e;P=34}rate=11}
-   else{po=PO.end;P=12;rate=6}}
-  const f=1-Math.exp(-rate*dt);po.forEach((q,i)=>cur[i]+=(q-cur[i])*f);pit+=(P-pit)*(1-Math.exp(-(k.ph==='dive'?5:10)*dt));roll+=((k.a?-k.a.s*16:0)-k.vx*1.2-roll)*(1-Math.exp(-6*dt));
-  H.position.copy(p);H.rotation.order='YXZ';H.rotation.set((-pit+sp)*D,yw*D,roll*D);H.updateMatrixWorld();
-  // joints in body space
-  const sb=cur[1]*D,ch=V(0,.5*Math.cos(sb),-.5*Math.sin(sb)),hs=ch.clone().add(V(0,.27*Math.cos(sb*.4),-.27*Math.sin(sb*.4)-.02));lay(b0,V(0,.1,0),V(0,ch.y-.08,ch.z));lay(hip,V(-.045,.02,0),V(.045,.03,0));hip.scale.x=1;HD.position.copy(hs);HD.rotation.x=(k.ph==='dive'&&cur[0]>60?.75:.0)+(k.ph==='swing'?cl(-el*.006,-.3,.3):0);BP.position.set(0,.33*Math.cos(sb),.23-.33*Math.sin(sb));BP.rotation.x=-sb;
-  let act=null,ext=0;for(const s of swings){if(sim>s.t0-.2&&sim<s.t0){act=s.a;ext=(sim-s.t0+.2)/.2}else if(sim>=s.t0&&sim<=s.t1){act=s.a;ext=1}else if(sim>s.t1&&sim<s.t1+.16){act=s.a;ext=-(1-(sim-s.t1)/.16)}}
-  for(const i of[0,1]){const s=i?1:-1,o=2+i*6,A=ch.clone().add(V(s*.215,-.04,0));let E,W;if(act&&ext>0&&act.s===s){H.worldToLocal(tmp.copy(act.P));const d=tmp.sub(A).normalize();E=A.clone().addScaledVector(d,.29).add(V(s*.03,0,.03));W=A.clone().addScaledVector(d,.58)}else{E=A.clone().addScaledVector(dir(cur[o],cur[o+1],s),.29);W=E.clone().addScaledVector(dir(cur[o]+cur[o+2],cur[o+1]*.6,s),.28)}lay(up_[i],A,E);lay(lo_[i],E,W);t1.copy(W).sub(E).normalize();hands[i].position.copy(W).addScaledVector(t1,.07);cuff[i].position.copy(W).addScaledVector(t1,-.03);cuff[i].quaternion.setFromUnitVectors(V(0,0,1),t1);
-   const Q=V(s*.095,-.03,0),d1=dir(cur[o+3],cur[o+4],s),N=Q.clone().addScaledVector(d1,.44),d2=dir(cur[o+3]+cur[o+5],cur[o+4]*.5,s),Y=N.clone().addScaledVector(d2,.43);lay(th_[i],Q,N);lay(sh_[i],N,Y);feet[i].position.copy(Y).addScaledVector(d2,.03);feet[i].rotation.set((cur[o+3]+cur[o+5])*D+(k.ph==='run'?0:-.55),0,0)}
-  line.visible=hook.visible=!!act;if(act){const i=act.s>0?1:0;H.updateMatrixWorld();H.localToWorld(hp.copy(hands[i].position));const a=hp.clone(),b=ext>0?hp.clone().lerp(act.P,ext):act.P.clone().lerp(hp,1+ext>.999?.999:1+ext),A=ext>0?a:b,Bb=ext>0?b:act.P;tmp.copy(Bb).sub(A);const L=Math.max(.01,tmp.length());line.position.copy(A).addScaledVector(tmp,.5);line.scale.set(1,L,1);line.quaternion.setFromUnitVectors(UP,tmp.divideScalar(L));hook.position.copy(Bb)}
-  // scarf follows through the air
-  H.localToWorld(tmp.copy(ch).add(V(0,.1,.06)));scarf.forEach((c,i)=>{const q=i?scarf[i-1].p:tmp;c.p.addScaledVector(vel,-dt*.0).y-=dt*1.2;c.p.x+=Math.sin(sim*14-i)*dt*.5;t1.copy(c.p).sub(q);const L=t1.length()||1;c.p.copy(q).addScaledVector(t1,Math.min(1,.12/L));c.o.position.copy(c.p).add(q).multiplyScalar(.5);c.o.lookAt(q)});
-  blob.visible=k.z<34;blob.position.set(p.x,.06,p.z);blob.scale.setScalar(cl(2-p.y*.05,.4,2));blob.material.opacity=cl(.42-p.y*.018,0,.4);
-  // chase camera
-  const v=vel.clone().normalize(),tall=cam.aspect<1,ds=(k.ph==='run'?3.600:k.ph==='end'?4.600+k.q*2.500:4.100)*(tall?1.25:1),want=v.multiplyScalar(-1).lerp(V(0,.2,1),k.ph==='dive'?.3:.62).normalize();if(k.ph==='end')want.set(.1,-.12,1).normalize();want.x+=k.a?-k.a.s*.22:0;want.multiplyScalar(ds);want.y+=k.ph==='run'?.5:.55;
-  const cf=1-Math.exp(-(k.ph==='dive'?3.6:4.6)*dt);if(!lk){off.copy(want);lk=p.clone()}off.lerp(want,cf);cam.position.copy(p).add(off);cam.position.y=Math.max(1.3,cam.position.y);cam.position.x=cl(cam.position.x,-F+1.5,F-1.5);const sk=cl((vel.length()-26)/40,0,.5);cam.position.x+=Math.sin(sim*47)*.05*sk;cam.position.y+=Math.cos(sim*41)*.05*sk;
-  lk.copy(p).addScaledVector(vel,k.ph==='end'?Math.max(0,.09-k.q*.09):.09);lk.y+=k.ph==='end'?.1:.35;cam.up.set(0,1,0);cam.lookAt(lk);cam.rotateZ((-k.vx*.018)+(k.a?k.a.s*.06:0));const wf=cl(60+vel.length()*.5,62,84)+(tall?6:0);fov+=(wf-fov)*(1-Math.exp(-4*dt));cam.fov=fov;cam.updateProjectionMatrix();wind.material.opacity=cl((vel.length()-20)/60,0,.4);
-  R.render(sc,cam);if(sim>END-1.45)$('ft').className='on';if(sim>=END&&flying===me)land()};
- for(let i=0;i<20;i++)scarf.forEach((c,j)=>c.p.set(0,TOP+1.500,74+j*.16));
- const fr=now=>{const dt=last?Math.min(.05,(now-last)/1000):.016;last=now;step(dt);me.raf=requestAnimationFrame(fr)};me.raf=requestAnimationFrame(fr)}catch(x){me.err=x;if(flying===me)land()}};
-$('sk').onclick=land;$('rp').onclick=fly;
+
 let emb=null;
 const wire=()=>{const c=location.hash.slice(8);if(view!=='course')return;
  if(c==='football'){const el=$('camp');if(/\.github\.io$/.test(location.hostname)){const i=document.createElement('iframe');i.src='https://10255042.github.io/skylar-football-camp/';i.title='Kick & Speak camp website';i.style.cssText='display:block;width:100%;height:78vh;border:1px solid var(--edge);background:#fff;margin-top:12px';el.firstChild.href=i.src;el.append(i)}else (async()=>{try{const e=await self.claude?.use?.('embed');if(!e||!el.isConnected)return;const h=await e.render(el,{server:'Artifacts',tool:'render_artifact',input:{slug:'https://claude.ai/artifact/2RKKnyrbzTrr5nv8JYTzmw'},editable:false});if(el.isConnected)emb=h;else h?.remove?.()}catch(x){}})()}
@@ -1170,19 +1129,27 @@ const RANK=[[1,'Rookie'],[4,'Runner'],[8,'Climber'],[13,'Night Runner'],[19,'Hig
 const AV=[['hero','chat'],['long','roof'],['bun','beach'],['short','office'],['cap','studio'],['long','pitch']];
 
 
-const DEF={dist:'daily',tk:{},ss:{},my:[],gr:[],ps:[],lt:'',app:'plan',ctry:'au',read:{},name:'',ava:0,pic:'',best:{},run:{},seen:{},log:[],vid:'real',deck:'slang',sel:0};
+const DEF={dist:'daily',tk:{},ss:{},my:[],gr:[],ps:[],lt:'',app:'plan',ctry:'au',read:{},name:'',ava:0,pic:'',best:{},run:{},seen:{},log:[],vid:'real',deck:'slang',sel:0,wk:{k:-1,l:0,w:0,t:0,ok:0},bon:0,dq:0,dy:{d:-1,j:-1}};
 const US={skylar:{n:'Skylar',a:0,h:'790cc9595a3f3fd1b98fef9d071c999a3ce28f07c5cc13478e03edc0a22d54e2'},kyle:{n:'Kyle',a:4,h:'4beecdc69d8694bd733465f37bd0283108755f2d69af0a98918ea584300e543d'}};
 const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}};
 const fresh=(u,j)=>{let o={};try{o=JSON.parse(j||'{}')||{}}catch(e){}return{...structuredClone(DEF),name:US[u].n,ava:US[u].a,...o}};
 let who='',S=fresh('skylar','{}'),was=null;
 const NM={};for(const c in TP)TP[c].forEach(t=>NM[c+'-'+sl(t[0])]=t[0]);FT.forEach(p=>p[2].forEach(t=>NM['football-'+sl(t)]=t));IP.forEach((p,i)=>[...p[2],...p[3]].forEach(t=>NM['ielts-'+i+'-'+sl(t)]=t));AP.forEach(p=>p[2]&&p[2].forEach(t=>NM['abroad-'+sl(t)]=t));for(const c in VI)VI[c][2].forEach(t=>NM['visa-'+c+'-'+sl(t)]=t);
 const snap=()=>{was={read:{...S.read},tk:{...S.tk},best:{...S.best},run:{...S.run}}};
+const day=()=>Math.floor((Date.now()+288e5)/864e5),wkey=()=>Math.floor((day()-6)/7);
+const wk=()=>{if(S.wk.k!==wkey())S.wk={k:wkey(),l:0,w:0,t:0,ok:0};return S.wk};
+const QS=[['l',2,'Finish 2 lessons or tasks'],['w',1,'Score 8+ in a Word run'],['t',1,'Score 9+ in a dialogue']];
+const tick=k=>{const w=wk();w[k]++;if(!w.ok&&QS.every(q=>w[q[0]]>=q[1])){w.ok=1;S.bon++;S.log.push([Date.now(),'Bonus','Weekly quests','+20 XP'])}};
+// the long goal: seven stamps, then take off
+const cnt=o=>Object.keys(o).length,good=(o,n)=>Object.values(o).filter(v=>v>=n).length;
+const STP=()=>[['Warm Up','Review 4 lessons',cnt(S.read),4,'home'],['Word Hunter','Score 8+ in 6 Word runs',good(S.run,8),6,'words'],['Street Talker','Score 9+ in 8 dialogues',good(S.best,9),8,'missions'],['Class Master','Review every lesson',cnt(S.read),LS.length,'home'],['Camp Leader','Get the football camp ready',...prog('football'),'course-football'],['IELTS Ready','Finish the IELTS plan',...prog('ielts'),'course-ielts'],['Accepted','Finish your applications',...prog('abroad'),'course-abroad']].map(x=>(x[2]=Math.min(x[2],x[3]),x));
+const stamps=()=>STP().filter(x=>x[2]>=x[3]).map(x=>x[0]);
 const note=()=>{const add=(k,t,v)=>S.log.push([Date.now(),k,t,v||'']);
- for(const k in S.read)if(!was.read[k])add('Lesson',LS.find(l=>l.id===k)?.t||k);for(const k in S.tk)if(!was.tk[k])add('Task',NM[k]||k);
+ for(const k in S.read)if(!was.read[k]){add('Lesson',LS.find(l=>l.id===k)?.t||k);tick('l')}for(const k in S.tk)if(!was.tk[k]){add('Task',NM[k]||k);tick('l')}
  for(const k in S.run)if((was.run[k]||0)<S.run[k])add('Word run',K[k]?.[0]||k,S.run[k]+' / 10');for(const k in S.best)if((was.best[k]||0)<S.best[k])add('Mission',M[k]?.n||k,S.best[k]+' / 12');S.log=S.log.slice(-300);snap()};
-let lastX=null,dt=0;
-const save=()=>{if(!who)return;note();store('wq-'+who,JSON.stringify(S));hud();const x=XP(),o=lastX;lastX=x;if(o===null||x<=o)return;const l=Math.floor(x/12)+1,e=$('drop');e.lastElementChild.textContent=l>Math.floor(o/12)+1?'Level '+l:`+${x-o} XP`;e.className='';void e.offsetWidth;e.className='on';clearTimeout(dt);dt=setTimeout(()=>e.className='',2200)};
-const XP=()=>[...Object.values(S.best),...Object.values(S.run)].reduce((a,b)=>a+b,0)+Object.keys(S.read).length*5+Object.keys(S.seen).length+Object.keys(S.tk).length*2;
+let lastX=null,lastS=[],dt=0;
+const save=()=>{if(!who)return;note();store('wq-'+who,JSON.stringify(S));hud();const x=XP(),o=lastX,st=stamps(),nw=st.find(q=>!lastS.includes(q));lastX=x;lastS=st;if(o===null||x<=o)return;const l=Math.floor(x/12)+1,e=$('drop');e.lastElementChild.textContent=nw?'Stamp: '+nw:l>Math.floor(o/12)+1?'Level '+l:`+${x-o} XP`;e.className='';void e.offsetWidth;e.className='on';clearTimeout(dt);dt=setTimeout(()=>e.className='',2200)};
+const XP=()=>[...Object.values(S.best),...Object.values(S.run)].reduce((a,b)=>a+b,0)+Object.keys(S.read).length*5+Object.keys(S.seen).length+Object.keys(S.tk).length*2+S.bon*20+S.dq*3;
 const hud=()=>{const x=XP();$('lv').textContent=Math.floor(x/12)+1;$('xp').style.width=x%12/12*100+'%'};
 
 /* scenery: layered skyline in haze, drawn once per view */
@@ -1249,10 +1216,19 @@ ${hood?`<path d="M50 9Q26 15 20 42Q16 62 25 81Q38 90 50 90Q62 90 75 81Q84 62 80 
 const upNext=()=>LS.find(l=>!S.read[l.id])||LS[LS.length-1];
 const lcard=l=>`<a href="#week-${l.id}" style="--k:${KC[lc(l.id)]}" class="${S.read[l.id]?'done':''}"><span>${l.w}${S.read[l.id]?', done':''}</span><b>${l.t}</b></a>`;
 const cards=()=>`<div class="ls">${LS.map(lcard).join('')}</div>`;
+const flat=()=>Object.entries(V).flatMap(([c,x])=>x[1].map(v=>[c,...v])).filter(v=>v[2].length<=30&&v[5].length<=46);
+const daily=()=>{const d=day(),P=['slang','phrases','abroad','food','texting','campus','core'],k=P[d%7],L=K[k][1],n=(d*11)%L.length,w=L[n],bad=NOMIX.filter(g=>g.includes(w[0])).flat(),o=[];for(let i=1;o.length<3;i++){const v=L[(n+i*3)%L.length];if(v!==w&&!o.includes(v[0])&&!bad.includes(v[0]))o.push(v[0]);if(i>200)break}const a=(d*5+(d>>2))%4;o.splice(a,0,w[0]);return{d,w,o,a}};
+const goal=()=>{const T=STP(),n=T.filter(x=>x[2]>=x[3]).length,c=T.findIndex(x=>x[2]<x[3]),t=T[c],left=Math.max(0,Math.ceil((Date.UTC(2028,8,1)-Date.now())/864e5));
+ return`<section class="card goal"><div class="gh"><div><span>Your goal</span><h1>Start university abroad</h1><p>Collect seven stamps, then take off.</p></div><div class="dn"><b>${left}</b><span>days to September 2028</span></div></div><div class="trk">${[...T,['Take Off','',n,7]].map((x,i)=>`<div class="${x[2]>=x[3]?'ok':i===c?'on':''}"><i>${x[2]>=x[3]?'✓':i===7?ic('abroad'):i+1}</i><b>${x[0]}</b><small>${x[2]} / ${x[3]}</small></div>`).join('')}</div>${t?`<div class="gn"><p><span>Next stamp</span><b>${t[0]}</b><em>${t[1]}</em></p><button class="go" data-go="${t[4]==='home'?'week-'+upNext().id:t[4]}">Go</button></div>`:''}</section>`};
+const trio=()=>{const w=wk(),q=daily(),done=S.dy.d===q.d,F=flat(),v=F[q.d%F.length],row=(c,L)=>{for(const[dt,h,ts]of L)for(const[k,t]of ts)if(!S.tk[k])return`<a href="#course-${c}" style="--k:${KC[c]}"><i>${ic(c)}</i><b>${t}</b><span>${dt}</span></a>`;return''};
+ return`<div class="trio"><section class="card"><h2>This week</h2><div class="qs">${QS.map(([k,n,t])=>`<div class="${w[k]>=n?'ok':''}"><i>${w[k]>=n?'✓':''}</i><b>${t}</b><span>${Math.min(n,w[k])} / ${n}</span></div>`).join('')}</div><p class="${w.ok?'g3':''}">${w.ok?'All done. +20 XP':'Finish all three for +20 XP'}</p></section>
+ <section class="card"><h2>Word of the day</h2><h3>${q.w[1]}</h3><div class="dq">${q.o.map((x,j)=>`<button data-q="${j}" class="${done?j===q.a?'ok':j===S.dy.j?'no':'':''}" ${done?'disabled':''}>${x}</button>`).join('')}</div><p class="${done&&S.dy.j===q.a?'g3':''}">${done?S.dy.j===q.a?'Correct. +3 XP':'Come back tomorrow':'One try a day. +3 XP'}</p></section>
+ <section class="card"><h2>Clip of the day</h2><h3>${v[2]}</h3><div class="cl"><span>${v[3]}, ${v[4]}</span><b>${v[5]}</b></div><button class="go" data-clip="${v[0]}">Watch</button></section></div>
+ <h2 class="hh">Next on your calendar</h2><div class="cal">${row('ielts',IP.map((p,i)=>[p[0],p[1],[...p[2],...p[3]].map(t=>['ielts-'+i+'-'+sl(t),t])]))}${row('abroad',AP.filter(p=>p[2]).map(p=>[p[0],p[1],p[2].map(t=>['abroad-'+sl(t),t])]))}${row('football',FT.map(p=>[p[0],p[1],p[2].map(t=>['football-'+sl(t),t])]))}</div>`};
 const pages={home:()=>{const x=XP(),lv=Math.floor(x/12)+1,rk=RANK.filter(q=>q[0]<=lv).pop(),nr=RANK.find(q=>q[0]>lv),l=upNext(),n=o=>Object.keys(o).length,m=l.m.find(k=>!S.best[k])||l.m[0],all=n(S.read)>=LS.length;
- return`<div class="me"><section class="card pf"><div class="av"><div class="im">${S.pic?'<img id="pic" alt="Your photo">':face(S.ava,'m')}</div><b>LV ${lv}</b></div><input type="text" id="nm" maxlength="16" placeholder="Your name" aria-label="Your name" autocomplete="off"><div class="rk">${rk[1]}${S.pic?'':', '+MASK[S.ava][5]}</div><div class="xb"><i style="width:${x%12/12*100}%"></i></div><p>${12-x%12} XP to level ${lv+1}</p><div class="pick" role="group" aria-label="Choose a mask">${AV.map((a,i)=>`<button data-a="${i}" aria-label="${MASK[i][5]} mask" title="${MASK[i][5]}" aria-pressed="${!S.pic&&i===S.ava}">${face(i,i)}</button>`).join('')}</div><label class="up"><input type="file" id="ph" accept="image/*">Use my own photo</label><div class="pf2"><button class="up" data-go="save">${who==='kyle'?'Teacher desk':'My record'}</button><button class="up" id="lo">Log out</button></div></section>
- <section class="card nxt"><div><span>${all?'All reviewed. Go again':'Start here'}: ${l.w}</span><h2>${l.t}</h2><p>${l.l}</p></div><div class="steps"><button class="hot" data-go="week-${l.id}"><i>1</i><b>Review the lesson</b><small>${S.read[l.id]?'Done':'+5 XP'}</small></button><button data-run="${l.d}"><i>2</i><b>Word run</b><small class="${S.run[l.d]?'ok':''}">${S.run[l.d]?`Best ${S.run[l.d]} / 10`:'10 questions'}</small></button><button data-m="${m}"><i>3</i><b>Talk to ${M[m].who}</b><small class="${S.best[m]?'ok':''}">${S.best[m]?`Best ${S.best[m]} / 12`:'4 replies'}</small></button></div></section></div>
- <h2 class="hh r">Courses<button class="go" data-go="city">Open city map</button></h2>${courseCards()}<h2 class="hh">Lessons by week</h2>${cards()}`},
+ return goal()+`<div class="me"><section class="card pf"><div class="av"><div class="im">${S.pic?'<img id="pic" alt="Your photo">':face(S.ava,'m')}</div><b>LV ${lv}</b></div><input type="text" id="nm" maxlength="16" placeholder="Your name" aria-label="Your name" autocomplete="off"><div class="rk">${rk[1]}${S.pic?'':', '+MASK[S.ava][5]}</div><div class="xb"><i style="width:${x%12/12*100}%"></i></div><p>${12-x%12} XP to level ${lv+1}</p><div class="pick" role="group" aria-label="Choose a mask">${AV.map((a,i)=>`<button data-a="${i}" aria-label="${MASK[i][5]} mask" title="${MASK[i][5]}" aria-pressed="${!S.pic&&i===S.ava}">${face(i,i)}</button>`).join('')}</div><label class="up"><input type="file" id="ph" accept="image/*">Use my own photo</label><div class="pf2"><button class="up" data-go="save">${who==='kyle'?'Teacher desk':'My record'}</button><button class="up" id="lo">Log out</button></div></section>
+ <section class="card nxt"><div><span>${all?'All reviewed. Go again':'Start here'}: ${l.w}</span><h2>${l.t}</h2><p>${l.l}</p></div><div class="steps"><button class="hot" data-go="week-${l.id}"><i>1</i><b>Review the lesson</b><small>${S.read[l.id]?'Done':'+5 XP'}</small></button><button data-run="${l.d}"><i>2</i><b>Word run</b><small class="${S.run[l.d]?'ok':''}">${S.run[l.d]?`Best ${S.run[l.d]} / 10`:'10 questions'}</small></button><button data-m="${m}"><i>3</i><b>Talk to ${M[m].who}</b><small class="${S.best[m]?'ok':''}">${S.best[m]?`Best ${S.best[m]} / 12`:'4 replies'}</small></button></div></section></div>${trio()}
+ <h2 class="hh r">Courses<button class="go" data-go="city">Open city map</button></h2>${courseCards()}<h2 class="hh">Lessons</h2>${cards()}`},
 save:()=>{const t=who==='kyle',D0=t?fresh('skylar',store('wq-skylar-view')||store('wq-skylar')):S,o=S;S=D0;let h;try{const n=x=>Object.keys(x).length,d=x=>new Date(x).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
  h=`<h1>${t?'Skylar’s record':'My record'}</h1><div class="kp">${[['Level',Math.floor(XP()/12)+1],['Lessons',n(S.read)+' / '+LS.length],['Word runs',n(S.run)+' / '+ORD.length],['Missions',n(S.best)+' / '+Object.keys(M).length]].map(q=>`<div><b>${q[1]}</b><span>${q[0]}</span></div>`).join('')}</div><h2 class="hh">Courses</h2>${t?courseCards().replace(/<a href="[^"]*"/g,'<div class="cx"').replace(/<\/a>/g,'</div>'):courseCards()}<h2 class="hh">Activity</h2><div class="lg">${S.log.length?S.log.slice(-40).reverse().map(x=>`<div><span>${d(+x[0])}</span><i>${esc(x[1])}</i><b>${esc(x[2])}</b><em>${esc(x[3])}</em></div>`).join(''):'<div><b>Nothing yet</b></div>'}</div>`}finally{S=o}
  return h+`<h2 class="hh">${t?'Load her save code':'Move to another device'}</h2><div class="box2"><p>${t?'Ask Skylar for the code from My record, then paste it here.':'Copy this code. Paste it on the other device, or send it to Kyle.'}</p>${t?'':'<button class="go" id="cc" style="margin:14px 0">Copy save code</button>'}<textarea id="sc" style="min-height:96px" placeholder="Paste a save code" aria-label="Save code"></textarea><button class="go b" id="lc">Load code</button><p id="sm" role="status" style="margin-top:10px"></p></div>`},
@@ -1269,10 +1245,11 @@ const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1
 const word=(()=>{let Q,i,sc,k;const cut=(w,e)=>{const n=e.toLowerCase().indexOf(w.toLowerCase());return n<0?'':e.slice(0,n)+'_____'+e.slice(n+w.length)};
  const q=()=>{const[w,o,a]=Q[i];$('pg').innerHTML=`<h1>${K[k][0]} word run</h1><div class="qz"><div class="bar2"><span>${i+1} / ${Q.length}</span><span>Score <b id="qs">${sc}</b></span></div><h2>${w[1]}</h2><p>${cut(w[0],w[2])}</p><div class="qo">${o.map((x,j)=>`<button data-j="${j}"><i>${'ABCD'[j]}</i><span>${x}</span></button>`).join('')}</div><button class="go" id="qn" style="visibility:hidden">${i<Q.length-1?'Next':'Finish'}</button></div>`;
   const B=[...$('pg').querySelectorAll('.qo button')];B.forEach((b,j)=>b.onclick=()=>{if(j===a)sc++;else b.className='no';B[a].className='ok';B.forEach(x=>x.disabled=true);$('qs').textContent=sc;$('qn').style.visibility='visible';$('qn').focus({preventScroll:true})});
-  $('qn').onclick=()=>{if(++i<Q.length)return q();S.run[k]=Math.max(S.run[k]||0,sc);save();$('pg').innerHTML=`<h1>${K[k][0]} word run</h1><div class="qz"><div class="n">${sc}<small> / ${Q.length}</small></div><div class="bt"><button class="go b" id="qa">Again</button><button class="go" id="qb">Done</button></div></div>`;$('qa').onclick=()=>go2(k);$('qb').onclick=()=>show()}};
+  $('qn').onclick=()=>{if(++i<Q.length)return q();S.run[k]=Math.max(S.run[k]||0,sc);if(sc>=8)tick('w');save();$('pg').innerHTML=`<h1>${K[k][0]} word run</h1><div class="qz"><div class="n">${sc}<small> / ${Q.length}</small></div><div class="bt"><button class="go b" id="qa">Again</button><button class="go" id="qb">Done</button></div></div>`;$('qa').onclick=()=>go2(k);$('qb').onclick=()=>show()}};
  const go2=x=>{run=true;bar();k=x;i=sc=0;const L=K[k][1],pos=shuf([0,1,2,3,0,1,2,3,...shuf([0,1,2,3]).slice(0,2)]);Q=shuf(L).slice(0,10).map((w,n)=>{const bad=NOMIX.filter(g=>g.includes(w[0])).flat(),at=L.indexOf(w);
    const near=shuf(L.filter(v=>v!==w&&!bad.includes(v[0])).sort((p,r)=>Math.abs(L.indexOf(p)-at)-Math.abs(L.indexOf(r)-at)).slice(0,7)).slice(0,3).map(v=>v[0]);near.splice(pos[n],0,w[0]);return[w,near,pos[n]]});$('page').scrollTop=0;q()};return go2})();
 const show=()=>{run=false;bar();try{emb?.remove?.()}catch(e){}emb=null;$('pg').innerHTML=pages[view]();$('page').style.setProperty('--k',view==='course'?KC[location.hash.slice(8)]:view==='week'?KC[lc(location.hash.slice(6))]:'#ff3b4b');$('page').scrollTop=0;wire();if(view==='save')wireSave();if(view!=='home')return;$('lo').onclick=gate;
+ document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const q=daily(),j=+b.dataset.q,y=$('page').scrollTop;S.dy={d:q.d,j};if(j===q.a)S.dq++;save();show();$('page').scrollTop=y});document.querySelector('[data-clip]').onclick=e=>{S.vid=e.currentTarget.dataset.clip;save();location.hash='watch'};
  $('nm').value=S.name;$('nm').oninput=e=>{S.name=e.target.value;save()};if(S.pic)$('pic').src=S.pic;
  $('ph').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image(),u=URL.createObjectURL(f);im.onload=()=>{const c=document.createElement('canvas'),k=Math.min(im.width,im.height);c.width=c.height=320;c.getContext('2d').drawImage(im,(im.width-k)/2,(im.height-k)/2,k,k,0,0,320,320);S.pic=c.toDataURL('image/jpeg',.85);URL.revokeObjectURL(u);save();show()};im.onerror=()=>{URL.revokeObjectURL(u);$('ph').parentNode.lastChild.textContent='Please choose a JPG or PNG'};im.src=u}};
 
@@ -1287,7 +1264,7 @@ const pick=j=>{if(P.st!=='ask')return;clearInterval(tm);const[l,o]=P.m.d[P.i],be
  const L={3:'Natural',2:'Gets the point across',1:'Awkward'}[P.s[P.i]];
  $('dlg').innerHTML=`<div class="say"><div class="who"><b>${P.m.who}</b>${pips()}</div><p class="line">${l}</p></div><div class="fb"><div class="t g${P.s[P.i]}">${own?'Say it out loud':L}</div>${own?'<p>Then compare with one natural answer.</p>':''}<q>${c[0]}</q><p>${c[2]}</p>${!own&&c[1]<3?`<p>Try: <b style="color:var(--ice)">${best[0]}</b></p>`:''}<button class="go" id="nx">${P.i<P.m.d.length-1?'Continue':'Finish'}</button></div>`;
  $('nx').onclick=next;$('nx').focus({preventScroll:true})};
-const next=()=>{P.i++;if(P.i<P.m.d.length)return ask();P.st='end';const t=P.s.reduce((a,b)=>a+b,0);S.best[P.id]=Math.max(S.best[P.id]||0,t);save();$('dlg').innerHTML='';
+const next=()=>{P.i++;if(P.i<P.m.d.length)return ask();P.st='end';const t=P.s.reduce((a,b)=>a+b,0);S.best[P.id]=Math.max(S.best[P.id]||0,t);if(t>=9)tick('t');save();$('dlg').innerHTML='';
  $('end').innerHTML=`<div class="end"><section><h1>Mission complete</h1><div class="n">${t}<small> / 12</small></div><div class="ph">${P.m.ph.map(p=>`<div><b>${p[0]}</b><span>${p[1]}</span></div>`).join('')}</div><div class="bt"><button class="go b" id="ag">Replay</button><button class="go" id="bk">Done</button></div></section></div>`;
  $('ag').onclick=()=>start(P.id);$('bk').onclick=()=>location.hash=back};
 const start=id=>{const m=M[id];P={id,m:{...m,d:(()=>{const at=shuf([0,1,2,Math.random()*3|0]);return m.d.map(([l,o],i)=>{const x=shuf(o.filter(q=>q[1]<3));x.splice(at[i],0,o.find(q=>q[1]===3));return[l,x]})})()},i:0,s:[],st:''};$('end').innerHTML='';$('npcb').innerHTML=npc(m.hair,PAL[m.sc]);$('obj').innerHTML=`<b>${m.n}</b><span>${m.goal}</span>`;ask()};
@@ -1297,9 +1274,9 @@ $('bkb').onclick=()=>{if(run)return show();location.hash=view==='play'?back:view
 const route=()=>{if(!who)return;clearInterval(tm);const h=location.hash.slice(1),id=h.startsWith('play-')&&M[h.slice(5)]?h.slice(5):'';view=id?'play':LS.some(l=>h==='week-'+l.id)?'week':h.startsWith('course-')&&CO[h.slice(7)]?'course':h==='city'||h==='courses'?'city':pages[h]&&h!=='week'&&h!=='course'?h:'home';run=false;if(!id)back=view==='home'?'home':h;if(view==='course')from=h;bar();$('app').classList.toggle('home',view==='home');$('page').hidden=!pages[view];$('city').hidden=view!=='city';if(view==='city'||view==='home')from=view;$('play').hidden=!id;$('app').classList.toggle('list',!!pages[view]);
  document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+(view==='week'||view==='course'?'city':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  scene=id?M[id].sc:'city';paint(scene);
- if(id)start(id);else if(view==='city'){run=false;bar();city();if(!flown)fly()}else show();if(view==='home'&&!window.THREE)setTimeout(()=>lib().catch(()=>{}),1500)};
+ if(id)start(id);else if(view==='city'){run=false;bar();city()}else show()};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b)location.hash='play-'+b.dataset.m;const Q=q=>e.target.closest(q),keep=(q)=>{const y=$('page').scrollTop;save();show();$('page').scrollTop=y;$('pg').querySelector(q)?.focus({preventScroll:true})};let z;if(z=Q('[data-tk]')){if(z.checked)S.tk[z.dataset.tk]=1;else delete S.tk[z.dataset.tk];save();recount()}if(z=Q('[data-app]')){S.app=z.dataset.app;keep(`[data-app="${S.app}"]`)}if(z=Q('[data-c]')){S.ctry=z.dataset.c;keep(`[data-c="${S.ctry}"]`)}if(z=Q('[data-del]')){S.my.splice(+z.dataset.del,1);keep('#an')}const N=e.target.closest('#nav a');if(N&&N.hash===location.hash)show();const G=e.target.closest('[data-go]');if(G)location.hash=G.dataset.go;const A=e.target.closest('[data-a]');if(A){S.ava=+A.dataset.a;S.pic='';save();show();$('pg').querySelector(`[data-a="${S.ava}"]`).focus({preventScroll:true})}const R=e.target.closest('[data-read]');if(R){S.read[R.dataset.read]=1;save();R.textContent='Reviewed, +5 XP';R.classList.add('b')}const t=e.target.closest('[data-d]');if(t){S.deck=t.dataset.d;save();show();$('pg').querySelector(`[data-d="${S.deck}"]`).focus({preventScroll:true})}const vv=e.target.closest('[data-v]');if(vv){S.vid=vv.dataset.v;save();show();$('pg').querySelector(`[data-v="${S.vid}"]`).focus({preventScroll:true})}const c=e.target.closest('[data-seen]');if(c){if(c.checked)S.seen[c.dataset.seen]=1;else delete S.seen[c.dataset.seen];save();$('sn').textContent=Object.values(V).flatMap(x=>x[1]).filter(v=>S.seen[v[0]]).length}const u=e.target.closest('[data-run]');if(u)word(u.dataset.run)});
-addEventListener('keydown',e=>{if(!who)return;if(flying){if(/^(Escape|Enter| )$/.test(e.key)){e.preventDefault();land()}return}if(view==='city'&&!e.metaKey&&!e.ctrlKey){const i=CK.indexOf(S.dist),q={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(q){e.preventDefault();const c=CK[(i+q+CK.length)%CK.length];pickC(c);document.querySelector(`.mk[data-k="${c}"]`).focus()}else if(e.key==='Enter'&&!e.target.closest?.('button:not(.mk),a')){e.preventDefault();location.hash='course-'+S.dist}}if(view==='play'&&P&&P.st==='ask'&&/^[1-4]$/.test(e.key)&&!e.metaKey&&!e.ctrlKey)pick(e.key-1)});
+addEventListener('keydown',e=>{if(!who)return;if(view==='city'&&!e.metaKey&&!e.ctrlKey){const i=CK.indexOf(S.dist),q={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(q){e.preventDefault();const c=CK[(i+q+CK.length)%CK.length];pickC(c);document.querySelector(`.mk[data-k="${c}"]`).focus()}else if(e.key==='Enter'&&!e.target.closest?.('button:not(.mk),a')){e.preventDefault();location.hash='course-'+S.dist}}if(view==='play'&&P&&P.st==='ask'&&/^[1-4]$/.test(e.key)&&!e.metaKey&&!e.ctrlKey)pick(e.key-1)});
 document.addEventListener('change',e=>{const k=e.target.dataset?.ss;if(k){S.ss[k]=e.target.value;save()}});
 addEventListener('hashchange',route);
 let rz;const ro=new ResizeObserver(()=>{clearTimeout(rz);rz=setTimeout(()=>{paint(scene);if(view==='city')city();},120)});ro.observe($('app'));
@@ -1311,7 +1288,7 @@ const wireSave=()=>{let sure=false;const m=t=>$('sm').textContent=t;if($('cc'))$
 let pickU='skylar';
 const setU=u=>{pickU=u;document.querySelectorAll('[data-u]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.u===u));$('lm').textContent='';$('pw').value='';$('pw').focus()};
 const gate=()=>{who='';store('wq-user',null);$('login').hidden=false;$('ls').innerHTML=face(0,'ls');$('lk').innerHTML=face(4,'lk');scene='city';paint('city');['page','play'].forEach(i=>$(i).hidden=true);$('city').hidden=true;S=fresh('skylar','{}');hud();setU('skylar')};
-const enter=u=>{const old=store('wq2');if(old&&!store('wq-kyle')){store('wq-kyle',old);store('wq2',null)}who=u;store('wq-user',u);S=fresh(u,store('wq-'+u));lastX=XP();snap();$('login').hidden=true;hud();route()};
+const enter=u=>{const old=store('wq2');if(old&&!store('wq-kyle')){store('wq-kyle',old);store('wq2',null)}who=u;store('wq-user',u);S=fresh(u,store('wq-'+u));lastX=XP();lastS=stamps();snap();$('login').hidden=true;hud();route()};
 document.querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>setU(b.dataset.u));
 $('lf').onsubmit=async e=>{e.preventDefault();const b=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(`wq|${pickU}|${$('pw').value}`)));if([...b].map(x=>x.toString(16).padStart(2,'0')).join('')===US[pickU].h){$('pw').blur();location.hash='home';enter(pickU)}else{$('lm').textContent='Wrong password. Try again.';$('pw').value='';$('pw').focus()}};
 {const u=store('wq-user');if(US[u])enter(u);else gate()}
