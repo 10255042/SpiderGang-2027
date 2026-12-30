@@ -78,6 +78,9 @@ p{margin:0}button{font:inherit;color:inherit;cursor:pointer;background:none;bord
 .otc{display:inline-block;margin:0 8px;padding:4px 12px;background:var(--mid);color:#1c1204;font-size:20px;user-select:all}
 @media(max-width:720px){.lv:has(#cl:not([hidden])){grid-template-columns:auto 40px 24px!important;gap:9px!important}}
 .cpw{display:grid;grid-template-columns:1fr 1fr 140px;gap:10px}.cpw input{height:50px;width:100%;background:#10162c;border:1px solid var(--edge);color:#fff;font:600 17px Barlow,sans-serif;padding:0 14px;border-radius:0}.cpw .go{padding:0;text-align:center}.cpw p{grid-column:1/-1;min-height:24px;color:#ff8a94!important}.cpw p.ok{color:var(--good)!important}@media(max-width:820px){.cpw{grid-template-columns:1fr}}
+#pg .secs{display:grid;columns:auto;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}#pg .secs .sec{margin:0}#pg .secs .sec:last-child:nth-child(odd){grid-column:1/-1}
+.tkb{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 20px}#pg .tkb .sec{margin:0;padding-bottom:18px}.tkb header{display:flex;justify-content:space-between;align-items:center}.tkb header .go{display:flex;align-items:center;gap:8px;height:44px;padding:0 24px;line-height:44px}.tkb header svg{width:20px;height:20px}.tkb p{line-height:1.55;margin:10px 0 0;font-size:17px}.tkb .ask .go{width:100%;margin-top:16px;text-align:center;padding:0}#pg .secs+.act{margin-top:20px}
+@media(max-width:980px){#pg .secs{grid-template-columns:1fr}.tkb{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1094,34 +1097,59 @@ Do people spend too much on gifts?
 Can you enjoy a holiday that isn't yours?
 What do you want more of next year?`]]},
 {id:'w14',w:'Lesson 15',t:'Year in Review',l:'Thank this year, plan the next one',d:'year',m:['countdown'],s:[
-['Warm-up',`Describe your 2026 in three words
-Why those three?
+['?Warm-up',`Describe your 2026 in three words
+Which word surprised you? Why?
+Show me one photo from this year
+What did you do for the first time?
 Which word do you want for 2027?`],
-['Phrases about your year',`That's on me|What was your fault this year?
+['My 2026 awards',`Song of the year|你聽最多的歌
+Meal of the year|最好吃的一餐
+Funniest moment|最好笑的一刻
+Biggest win|最大的收穫
+Best plot twist|最意外的事`],
+['Phrases about your year',`That's on me|What was your fault?
 Understood the assignment|Who did a perfect job?
-Living rent-free in my head|A song or moment you can't forget
+Living rent-free in my head|What can't you forget?
 It hits different|What felt extra special?
-I'll take it|Not perfect, but good enough
-Run it back|Which day would you live again?`],
+I'll take it|What was good enough?
+Run it back|Which day, one more time?`],
+['More phrases to finish',`I'm cooked|When were you in trouble?
+Ain't no way|What shocked you?
+Let him cook|Who had a crazy plan?
+You read me like a book|Who knows you best?
+I'm chilling|Your perfect day off?
+Caught in 4K|Who got caught?`],
 ['Look back',`Looking back, the best part was…|回頭看，最棒的是…
 The hardest part was…|最難的是…
 I never thought I'd…|我從沒想過我會…
+I finally learned how to…|我終於學會…
 One thing I'd do differently is…|我會換個做法的是…`],
 ['Say thank you',`I'm grateful to … for …ing|謝謝…做了…
 I couldn't have done it without…|沒有…我做不到
 You were there when…|…的時候你都在
+Thanks for putting up with me|謝謝你忍受我
 It meant a lot to me|這對我意義很大`],
 ['Look ahead',`I'm hoping to … by the end of 2027|希望 2027 年底前能…
 This time next year, I'll be …ing|明年此時我會正在…
 My first step is…|我的第一步是…
-I'm going to cut down on…|我要減少…`],
+I'm going to cut down on…|我要減少…
+I can't wait to…|我等不及要…`],
+['New Year worldwide',`Sydney Harbour fireworks|雪梨港跨年煙火
+Big Ben at midnight|倫敦大笨鐘倒數
+Auld Lang Syne|英國人跨年唱的歌
+the ball drop|紐約時代廣場降球
+New Year's resolution|新年新希望`],
+['?Would you rather',`Repeat 2026 or skip to 2028?
+Forget one day or repeat one day?
+Know the future or change the past?
+One big goal or ten small ones?
+A year of travel or a year of music?`],
 ['?Talk about it',`What did you get better at this year?
 Who helped you more than they know?
 What are you leaving behind in 2026?
-What would make 2027 a great year?`],
-['?One-minute talk',`Two good moments and one hard one
-One person to thank, and why
-One goal, and your first step`]]}];
+Do New Year's resolutions ever work?
+What would make 2027 a great year?`]],
+tk:['Model talk',['My 2026 in three words: new, noisy and brave.','Looking back, the best part was joining the school band. I never thought I would play in front of three hundred people. My hands were shaking, but it hit different.','The hardest part was saying goodbye to my best friend, who moved to Perth. I still text her every Sunday.','I am grateful to my brother for listening to me practise the same song a hundred times. I could not have done it without him.','In 2027, I am hoping to write one song of my own. My first step is to write four lines every night. This time next year, I will be playing it for you.'],['Give your three words','Tell the best part','Tell the hardest part','Thank one person','Share one goal and a first step']]}];
 
 // topics still to teach: title, rows, question
 const TP={
@@ -1543,7 +1571,7 @@ album:()=>{const i=+location.hash.slice(7),m=AM[i],o=S.al[i]||{},[t,a]=alb(i),ks
  <h2 class="hh">My notes</h2><div class="nts">${nt('f','Favourite song, and why','One song, one reason')}${nt('w','New words','Words and what they mean')}${nt('l','My four lines','Write your own, about this month')}</div>`},
 
 week:()=>{const i=LS.findIndex(l=>location.hash==='#week-'+l.id),l=LS[i],a=LS[i-1],b=LS[i+1],row=t=>t.trim().split('\n').map(x=>{const[p,q]=x.split('|');return q?`<div><b>${p}</b><span>${q}</span></div>`:`<div class="one"><b>${p}</b></div>`}).join('');
- return`<div class="lh"><div><span>${l.w}</span><h1>${l.t}</h1></div><nav aria-label="Other lessons">${a?`<a href="#week-${a.id}">Previous</a>`:''}${b?`<a href="#week-${b.id}">Next</a>`:''}</nav></div>`+(l.all?`<div class="wd" style="margin-bottom:20px">${K[l.d][1].map(w=>`<div><b>${w[0]}</b><span>${w[1]}</span></div>`).join('')}</div>`:`<div class="secs">${l.s.map(([h,t])=>`<section class="sec${h[0]==='?'?' ask':''}"><h2>${h.replace('?','')}</h2>${row(t)}</section>`).join('')}</div>`)+`<div class="act"><button class="go${S.read[l.id]?' b':''}" data-read="${l.id}">${S.read[l.id]?'Reviewed':'Mark as reviewed'}</button><button class="go b" data-run="${l.d}">Word run</button>${l.m.map(m=>`<button class="go b" data-m="${m}">${M[m].n}</button>`).join('')}</div>`},
+ return`<div class="lh"><div><span>${l.w}</span><h1>${l.t}</h1></div><nav aria-label="Other lessons">${a?`<a href="#week-${a.id}">Previous</a>`:''}${b?`<a href="#week-${b.id}">Next</a>`:''}</nav></div>`+(l.all?`<div class="wd" style="margin-bottom:20px">${K[l.d][1].map(w=>`<div><b>${w[0]}</b><span>${w[1]}</span></div>`).join('')}</div>`:`<div class="secs">${l.s.map(([h,t])=>`<section class="sec${h[0]==='?'?' ask':''}"><h2>${h.replace('?','')}</h2>${row(t)}</section>`).join('')}</div>`)+(l.tk?`<div class="tkb"><section class="sec"><header><h2>${l.tk[0]}</h2>${SP?`<button class="go b" data-talk>${SPK}Play</button>`:''}</header>${l.tk[1].map(p=>`<p>${p}</p>`).join('')}</section><section class="sec ask"><h2>Now you, in one minute</h2>${l.tk[2].map((p,i)=>`<div class="one"><b>${i+1}. ${p}</b></div>`).join('')}<button class="go" id="mt">Start one minute</button></section></div>`:'')+`<div class="act"><button class="go${S.read[l.id]?' b':''}" data-read="${l.id}">${S.read[l.id]?'Reviewed':'Mark as reviewed'}</button><button class="go b" data-run="${l.d}">Word run</button>${l.m.map(m=>`<button class="go b" data-m="${m}">${M[m].n}</button>`).join('')}</div>`},
 missions:()=>{const ks=D.flatMap(d=>d.m),n=ks.reduce((a,m)=>a+LVS.filter((_,i)=>(S.md['m-'+m]||0)>>i&1).length,0);return`<div class="plh"><h1>Play</h1><span>${n} / ${ks.length*4} cleared</span>${vbar()}</div>${lvbar()}`+D.map(d=>`<div class="dist"><h2>${d.n}</h2>${d.m.map(m=>`<button class="c" data-m="${m}"><b>${M[m].n}</b>${dots('m-'+m)}</button>`).join('')}</div>`).join('')},
 words:()=>{const g=K[S.deck]?S.deck:'slang',d=K[g];return`<h1>Words</h1><div class="tabs" style="--n:6">${ORD.map(k=>`<button data-d="${k}" aria-pressed="${k===g}">${K[k][0]}</button>`).join('')}</div>${lvbar()}<div class="bar2"><span>${d[1].length} words${S.run[g]?`. Best ${S.run[g]} / 10`:''}${dots('r-'+g)}</span><button class="go" data-run="${g}">Word run</button></div><div class="wd">${d[1].map(w=>`<div><b>${w[0]}</b><span>${w[1]}</span></div>`).join('')}</div>`},
 watch:()=>{const g=V[S.vid]?S.vid:'real',n=Object.values(V).flatMap(x=>x[1]).filter(v=>S.seen[v[0]]).length;
@@ -1560,7 +1588,8 @@ const word=(()=>{let Q,i,sc,k,L,to;const cut=(w,e)=>{const n=e.toLowerCase().ind
    const B=[...$('pg').querySelectorAll('.qo button')],end=(j,b)=>{if(done||!B[a].isConnected)return;done=true;if(b&&j!==a)b.className='no';B[a].className='ok';B.forEach(x=>x.disabled=true);after(j===a,w)};B.forEach((b,j)=>b.onclick=()=>end(j,b));if(L===3)to=setTimeout(()=>end(-1),10000)}
   $('qn').onclick=()=>{if(++i<Q.length)return q();if(L>1)S.run[k]=Math.max(S.run[k]||0,sc);const win=sc>=8;if(win){tick('w');clear('r-'+k,K[k][0])}save();$('pg').innerHTML=`<h1>${K[k][0]} word run</h1><div class="qz"><div class="n">${sc}<small> / ${Q.length}</small></div><p class="${win?'g3':''}">${win?LVS[L-1][0]+' cleared':'Score 8 to clear '+LVS[L-1][0]}</p><div class="bt"><button class="go b" id="qa">${win&&L<4?'Try '+LVS[L][0]:'Again'}</button><button class="go" id="qb">Done</button></div></div>`;$('qa').onclick=()=>{if(win&&L<4){S.lv=L+1;save()}go2(k)};$('qb').onclick=()=>show()}};
  const go2=x=>{clearTimeout(to);run=true;bar();k=x;L=S.lv;i=sc=0;const A=K[k][1],pos=shuf([0,1,2,3,0,1,2,3,...shuf([0,1,2,3]).slice(0,2)]);Q=shuf(A).slice(0,10).map((w,n)=>{const bad=NOMIX.filter(g=>g.includes(w[0])).flat(),at=A.indexOf(w),c=A.filter(v=>v!==w&&!bad.includes(v[0])).sort((p,q)=>Math.abs(A.indexOf(p)-at)-Math.abs(A.indexOf(q)-at)),near=shuf(L===1?c.slice(-6):c.slice(0,L===3?4:7)).slice(0,L===1?1:3).map(v=>v[0]),z=L===1?pos[n]%2:pos[n];near.splice(z,0,w[0]);return[w,near,z]});$('page').scrollTop=0;q()};go2.stop=()=>clearTimeout(to);return go2})();
-const show=(live=1)=>{run=false;bar();try{emb?.remove?.()}catch(e){}emb=null;$('pg').innerHTML=pages[view]();$('page').style.setProperty('--k',view==='course'?KC[location.hash.slice(8)]:view==='week'?KC[lc(location.hash.slice(6))]:view==='music'||view==='board'?KC.music:view==='album'?VC[+location.hash.slice(7)]:'#ff3b4b');$('page').scrollTop=0;wire();if(view==='save'){if(CL)wireCloud(live);else wireSave()}if(view==='board')wireBoard();document.querySelectorAll('[data-al]').forEach(b=>b.oninput=()=>{const i=+location.hash.slice(7);(S.al[i]??={})[b.dataset.al]=b.value;save()});document.querySelectorAll('[data-clip]').forEach(b=>b.onclick=()=>{S.vid=b.dataset.clip;save();location.hash='watch'});if(view!=='home')return;$('lo').onclick=()=>CL?leave():gate();
+let mti=0;
+const show=(live=1)=>{run=false;bar();try{emb?.remove?.()}catch(e){}emb=null;$('pg').innerHTML=pages[view]();$('page').style.setProperty('--k',view==='course'?KC[location.hash.slice(8)]:view==='week'?KC[lc(location.hash.slice(6))]:view==='music'||view==='board'?KC.music:view==='album'?VC[+location.hash.slice(7)]:'#ff3b4b');$('page').scrollTop=0;wire();if(view==='save'){if(CL)wireCloud(live);else wireSave()}if(view==='board')wireBoard();clearInterval(mti);if($('mt'))$('mt').onclick=()=>{const b=$('mt');clearInterval(mti);let n=60;b.textContent='60';mti=setInterval(()=>{if(!b.isConnected)return clearInterval(mti);n--;b.textContent=n>0?n:'Time. Go again';if(n<=0)clearInterval(mti)},1000)};document.querySelectorAll('[data-talk]').forEach(b=>b.onclick=()=>{if(SP.speaking){SP.cancel();return}S.snd=1;say(LS.find(x=>location.hash==='#week-'+x.id).tk[1].join(' '),'Mia')});document.querySelectorAll('[data-al]').forEach(b=>b.oninput=()=>{const i=+location.hash.slice(7);(S.al[i]??={})[b.dataset.al]=b.value;save()});document.querySelectorAll('[data-clip]').forEach(b=>b.onclick=()=>{S.vid=b.dataset.clip;save();location.hash='watch'});if(view!=='home')return;$('lo').onclick=()=>CL?leave():gate();
  document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const q=daily(),j=+b.dataset.q,y=$('page').scrollTop;S.dy={d:q.d,j};if(j===q.a)S.dq++;save();show();$('page').scrollTop=y});
  $('nm').value=S.name;$('nm').oninput=e=>{S.name=e.target.value;save()};if(S.pic)$('pic').src=S.pic;
  $('ph').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image(),u=URL.createObjectURL(f);im.onload=()=>{const c=document.createElement('canvas'),k=Math.min(im.width,im.height);c.width=c.height=320;c.getContext('2d').drawImage(im,(im.width-k)/2,(im.height-k)/2,k,k,0,0,320,320);S.pic=c.toDataURL('image/jpeg',.85);URL.revokeObjectURL(u);save();show()};im.onerror=()=>{URL.revokeObjectURL(u);$('ph').parentNode.lastChild.textContent='Please choose a JPG or PNG'};im.src=u}};
